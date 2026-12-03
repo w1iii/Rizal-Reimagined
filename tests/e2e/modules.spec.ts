@@ -14,6 +14,23 @@ test.describe('modules', () => {
     await expect(page.locator('#poem-panel [lang="en"]')).toContainText('Farewell, dear Fatherland');
   });
 
+  test('works: chapter guide slides through every chapter', async ({ page }) => {
+    await page.goto('/works/noli-me-tangere');
+    const status = page.getByText(/^Chapter 1(–2)? of 64$/);
+    await expect(status).toBeVisible();
+    const prev = page.getByRole('button', { name: 'Previous chapters' });
+    const next = page.getByRole('button', { name: 'Next chapters' });
+    await expect(prev).toBeDisabled();
+    await next.click();
+    await expect(page.getByText(/^Chapter 3–4 of 64$/)).toBeVisible();
+    await expect(prev).toBeEnabled();
+    await page.getByLabel('Go to').selectOption({ label: 'Epilogue' });
+    await expect(page.getByText(/Epilogue of 64$/)).toBeVisible();
+    await expect(next).toBeDisabled();
+    await expect(page.getByRole('listitem', { name: 'Epilogue: Epilogue' })).toBeInViewport();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  });
+
   test('study: authoritative scoring, explanations, and persistence across reloads', async ({ page }) => {
     await page.goto('/study');
     await page.getByRole('button', { name: /^Life and travels · \d+$/ }).click();

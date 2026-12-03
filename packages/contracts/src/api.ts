@@ -207,6 +207,8 @@ export const workSectionSchema = z.object({
   label: z.string(),
   title: z.string(),
   summary: z.string().nullable(),
+  /** Where in the cited edition the summary was read, e.g. "Ch. IV, l. 2740". */
+  locator: z.string().nullable(),
 });
 export type WorkSection = z.infer<typeof workSectionSchema>;
 

@@ -101,6 +101,7 @@ questions:
     prompt: Name the field in Manila where Rizal was executed on 30 December 1896.
     points: 1
     accepted: [Bagumbayan, Bagumbayan Field]
-    explanation: Craig and Derbyshire both name Bagumbayan Field, now Rizal Park.
+    explanation: Craig names Bagumbayan Field, "now called the Luneta", and Derbyshire describes the field crowded with troops.
     citations:
-      - { source: craig-1913, locator: "Ch. X, l. 6561", claim: Bagumbayan }
+      - { source: craig-1913, locator: "Ch. X, l. 6561–6562", claim: Bagumbayan Field now called the Luneta, excerpt: "then Bagumbayan Field, now called the Luneta" }
+      - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1675", claim: Bagumbayan Field at the execution, excerpt: "Bagumbayan Field was crowded with troops" }

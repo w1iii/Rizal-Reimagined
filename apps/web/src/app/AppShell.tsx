@@ -26,7 +26,7 @@ function NavItems({ onNavigate, idPrefix }: { onNavigate?: () => void; idPrefix:
           end={n.end}
           onClick={onNavigate}
           className={({ isActive }) =>
-            `relative inline-flex items-center min-h-[44px] px-1 font-sans text-[0.8125rem] font-bold uppercase tracking-[0.1em] no-underline ${
+            `relative inline-flex items-center min-h-[44px] px-1 font-sans text-[0.875rem] font-bold uppercase tracking-[0.08em] whitespace-nowrap no-underline ${
               isActive ? 'text-burgundy' : 'text-ink hover:text-burgundy'
             }`
           }
@@ -35,7 +35,11 @@ function NavItems({ onNavigate, idPrefix }: { onNavigate?: () => void; idPrefix:
             <>
               {n.label}
               {isActive && (
-                <m.span layoutId={`${idPrefix}-underline`} className="absolute left-1 right-1 bottom-2 h-[2px] bg-burgundy" transition={{ duration: 0.2, ease: EASE }} />
+                <m.span
+                  layoutId={`${idPrefix}-underline`}
+                  className="absolute left-1 right-1 bottom-2 h-[2px] bg-burgundy"
+                  transition={{ duration: 0.2, ease: EASE }}
+                />
               )}
             </>
           )}
@@ -63,13 +67,24 @@ function Masthead() {
     <header className="wrap pt-3 md:pt-5">
       <div className="rule-double border-b border-b-border flex items-center justify-between gap-4 py-2 md:py-3">
         <Link to="/" className="no-underline text-ink hover:text-ink">
-          <span className="block font-display font-bold text-[1.5rem] md:text-[1.75rem] leading-none tracking-[-0.02em]">Rizal Reimagined</span>
-          <span className="hidden sm:block font-sans text-[0.6875rem] tracking-[0.16em] text-muted mt-1">THE LIFE, WRITINGS &amp; LEGACY OF JOSÉ RIZAL</span>
+          <span className="block font-display font-bold text-[1.5rem] md:text-[1.75rem] leading-none tracking-[-0.02em]">
+            Rizal Reimagined
+          </span>
+          <span className="hidden sm:block font-sans text-[0.8125rem] tracking-[0.12em] whitespace-nowrap text-muted mt-1">
+            THE LIFE, WRITINGS &amp; LEGACY OF JOSÉ RIZAL
+          </span>
         </Link>
-        <nav aria-label="Main" className="hidden xl:flex items-center gap-7">
+        <nav aria-label="Main" className="hidden min-[85rem]:flex items-center gap-x-5">
           <NavItems idPrefix="desktop" />
         </nav>
-        <button ref={triggerRef} type="button" className="btn xl:hidden" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(true)}>
+        <button
+          ref={triggerRef}
+          type="button"
+          className="btn min-[85rem]:hidden"
+          aria-haspopup="dialog"
+          aria-expanded={open}
+          onClick={() => setOpen(true)}
+        >
           <Menu aria-hidden="true" size={18} /> Menu
         </button>
       </div>
@@ -100,10 +115,7 @@ function Footer() {
   return (
     <footer className="wrap mt-16 mb-8">
       <div className="rule-double pt-4 flex flex-col md:flex-row md:justify-between gap-2 meta">
-        <span>Rizal Reimagined · a public, no-login educational archive. No accounts, no tracking; progress stays in your browser.</span>
-        <span>
-          Map data: Made with Natural Earth (public domain) · Rendered with MapLibre · <Link to="/references">Sources &amp; credits</Link>
-        </span>
+        <Link to="/references">Sources &amp; credits</Link>
       </div>
     </footer>
   );

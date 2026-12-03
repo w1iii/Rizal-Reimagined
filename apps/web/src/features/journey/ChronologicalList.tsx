@@ -56,7 +56,7 @@ export function ChronologicalList({
                         {loc ? loc.name : 'Place not recorded'} ·{' '}
                         <StatusChip status={e.verificationStatus} />
                       </p>
-                      <p className="m-0 text-[0.9375rem]">{e.summary}</p>
+                      <p className="m-0 text-[1rem]">{e.summary}</p>
                       <button
                         type="button"
                         className="btn btn-sm btn-quiet !px-0 text-burgundy"

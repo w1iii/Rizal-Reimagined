@@ -1,7 +1,12 @@
 # Content release metadata. One current release; seeds and snapshots are generated from it.
-version: 2026-12-03-draft-1
-status: draft # draft until the project owner reviews every record and sets status: reviewed
+version: 2026-12-03-reviewed-1
+status: reviewed
 schemaVersion: 1
 notes: >-
-  First researched content set. Records are "sourced" (cited against fetched public-domain
-  texts) and await editorial review. Coordinates are approximate city centres unless marked "site".
+  Editorial review completed 2026-12-03 by Claude (AI) at the project owner's request: every
+  quoted excerpt was matched verbatim against the cited public-domain text, every other claim was
+  read against its cited lines, unsupported wording was rewritten or removed, and the NHCP records
+  were re-read online. One event remains "disputed" (Port Said or Suez) and shows both accounts.
+  Chapter summaries for both novels were written from Derbyshire's translations. Coordinates are
+  approximate city centres unless marked "site". A human historian's sign-off is still advisable
+  before public launch.

@@ -183,7 +183,7 @@ export function Timeline({
                     className="absolute left-0 right-0 top-[1.85rem] h-px bg-border"
                   />
                   <p
-                    className={`eyebrow m-0 h-4 text-[0.625rem] truncate pr-2 ${newPeriod ? '' : 'invisible'}`}
+                    className={`eyebrow m-0 h-4 text-[0.75rem] truncate pr-2 ${newPeriod ? '' : 'invisible'}`}
                   >
                     {periodTitle.get(e.periodIds[0] ?? '') ?? ''}
                   </p>
@@ -202,7 +202,7 @@ export function Timeline({
                     >
                       {year}
                     </span>
-                    <span className="font-sans text-[0.75rem] leading-tight mt-1 line-clamp-2">
+                    <span className="font-sans text-[0.875rem] leading-tight mt-1 line-clamp-2">
                       {e.title}
                     </span>
                   </button>

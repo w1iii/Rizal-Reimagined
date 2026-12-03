@@ -1,6 +1,6 @@
 # Events in editorial chronological order (file order is the tie-breaker for uncertain dates).
 # Locators: "Ch. N, l. X" = chapter and Gutenberg plain-text line number in the cited edition.
-# status: sourced = cited against fetched text, awaiting editorial review.
+# status: reviewed = every claim checked against the cited text (2026-12-03); disputed = sources disagree and both accounts are shown.
 
 - id: birth-in-calamba
   title: Born in Calamba
@@ -9,16 +9,17 @@
   visit: calamba-childhood
   periods: [early-life]
   summary: José Rizal is born in Calamba, Laguna, into a large family of prosperous tenants on the Dominican estate.
-  significance: The family's position on the friar estate shaped Rizal's later writing on land, power and reform.
+  significance: The family's tenancy on the Dominican estate later led to a dispute over ownership and rents, and the destruction of their homes, including Rizal's birthplace.
   narrative:
     - Rizal was born in Kalamba (Calamba), a lakeside town in Laguna, on 19 June 1861.
     - His family were among the more prosperous tenants of the Dominican hacienda. Their house faced the village church across the market-place.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. IV, l. 2268", claim: birth date and place, excerpt: "was born in Kalamba, June 19, 1861." }
     - { source: nhcp-marker, locator: marker text, claim: birth date }
-    - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 835–842", claim: family on the Dominican estate, excerpt: "there was born in 1861 into the already large family of one of the more prosperous tenants on the Dominican estate" }
+    - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 835–842", claim: family on the Dominican estate and house facing the church, excerpt: "there was born in 1861 into the already large family of one of the more prosperous tenants on the Dominican estate" }
+    - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1226–1230", claim: later destruction of the family homes during the dispute, excerpt: "after the homes of his family, including his own birthplace, had been ruthlessly destroyed by military force" }
 
 - id: studies-begin-in-manila
   title: Begins studies in Manila
@@ -27,12 +28,12 @@
   visit: manila-schooling
   periods: [philippine-education]
   summary: After an examination at San Juan de Letran, Rizal enters the Jesuit Ateneo Municipal in Manila.
-  significance: The Ateneo's Jesuit teaching, which he later praised, formed his literary and scientific habits.
+  significance: Craig notes the Ateneo was so sought after that waits of two or three years for a place were not uncommon.
   narrative:
     - A tablet at his first Manila lodging, a nipa house in Calle Espeleta, gives the date of his arrival as late February 1872. Rizal's own recollections place the formal start of his studies in June.
     - He first sat the catechism examination at San Juan de Letran, then in July entered the Ateneo. He was a day pupil (externe) until his fourth year.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. V, l. 2812–2830", claim: arrival in Manila and entry into the Ateneo, excerpt: "Then he went back to Kalamba and in July passed into the Ateneo" }
   variants:
@@ -50,7 +51,7 @@
     - Having won most of the Ateneo's prizes, Rizal received his Bachelor of Arts. He entered the University of Santo Tomas, studying philosophy in the first year and specialising in medicine in the second.
     - Derbyshire notes he also continued advanced studies in agriculture at the Ateneo while attending Santo Tomas.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 912–915", claim: bachelor's degree in 1877, excerpt: "He received a bachelor's degree according to the Spanish system in 1877" }
     - { source: craig-1913, locator: "Ch. V, l. 3255–3260", claim: entry to Santo Tomas and course of study }
@@ -67,7 +68,7 @@
     - In 1879, while studying at Santo Tomas, Rizal referred to the Philippines as his "patria" in a prize poem.
     - Derbyshire writes that the authorities treated it as a schoolboy's vagary rather than a serious offence.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 915–918", claim: 1879 prize poem using "patria", excerpt: "where in 1879 he startled the learned doctors by a reference in a prize poem to the Philippines as his \"patria,\" fatherland" }
 
@@ -78,12 +79,12 @@
   visit: manila-schooling
   periods: [philippine-education, studies-abroad]
   summary: Rizal leaves Manila on the steamer Salvadora, on a passport in the name of Jose Mercado.
-  significance: His brother Paciano financed the journey that began ten years of study and writing abroad.
+  significance: He left without announcing his plans, on a passport made out in another name.
   narrative:
     - By May 1882 Rizal had decided to go to Europe. His brother Paciano gave him seven hundred pesos, and his sister Saturnina entrusted him with a diamond ring for emergencies.
     - A telegram disguised as news of a patient called him back to Manila. He sailed on the steamer Salvadora with a passport made out to "Jose Mercado".
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. V, l. 3415–3440", claim: "decision, funding, steamer and passport", excerpt: "By May of 1882 Rizal had made up his mind to set sail for Europe" }
 
@@ -99,7 +100,7 @@
     - After five days the Salvadora reached the British colony of Singapore. Rizal was struck by its improvements and by how secure local people seemed in their rights.
     - There he transferred to a French mail steamer for the voyage to Europe.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. V, l. 3441–3452", claim: Singapore stop and change of steamer, excerpt: "There Rizal saw a modern city for the first time." }
 
@@ -115,7 +116,7 @@
     - Rizal disembarked at Marseilles and went by rail to Barcelona, spending a day at the frontier town of Port-Bou.
     - In Barcelona he met many former Ateneo schoolmates, who held a special gathering for him in a café on the Plaza de Catalonia.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3470–3490", claim: route via Marseilles and welcome in Barcelona, excerpt: "Rizal disembarked at Marseilles ... and then went by rail to Barcelona" }
 
@@ -131,7 +132,7 @@
     - In 1885 Rizal completed the second of his two courses in Madrid, holding licentiates in medicine and in philosophy and literature.
     - He then toured the Spanish countryside to compare the Spanish peasant with the farmers of his homeland.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3735–3742", claim: completion of both courses in 1885, excerpt: "In 1885, having completed the second of his two courses, with his credentials of licentiate in medicine and also in philosophy and literature" }
 
@@ -147,7 +148,7 @@
     - From the autumn of 1885 Rizal studied in Paris. He became a favourite pupil of the oculist Craig calls "Doctor L. de Weckert", concentrating on eye diseases common in the Philippines.
     - Craig writes that a fourth of Noli Me Tángere was written in Paris.
   works: [{ id: noli-me-tangere, relation: written }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3747–3758", claim: Paris studies and part of Noli written there, excerpt: "In Paris a fourth of \"Noli Me Tangere\" was written, and Rizal specialized in ophthalmology" }
 
@@ -163,7 +164,7 @@
     - Having kept up his German in Paris, Rizal went to Germany. He was at Heidelberg for the five-hundredth anniversary of the university's foundation.
     - Craig dates this only by the anniversary, so the year shown here is approximate.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3758–3777", claim: Heidelberg stay and poem }
 
@@ -178,7 +179,7 @@
   narrative:
     - From Heidelberg Rizal went to Leipzig, then known for its new studies in psychology. He took up the comparison of race characteristics as shaped by environment, history and language.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3841–3849", claim: Leipzig studies, excerpt: "From Heidelberg he went to Leipzig" }
 
@@ -189,16 +190,17 @@
   visit: berlin-1887
   periods: [studies-abroad, reform-writing]
   summary: Rizal finishes Noli Me Tángere in Berlin and has it printed, with Maximo Viola paying for the edition.
-  significance: The novel exposed abuses of the friar-dominated colonial order and made Rizal a marked man.
+  significance: Derbyshire reads the title as naming a "social cancer" that affected the whole body of the colony.
   narrative:
     - In Berlin Rizal joined the Berlin Anthropological Society under Rudolf Virchow's sponsorship. In a third-floor lodging near the university he wrote the latter half of Noli Me Tángere.
     - Funds from home were late. His countryman Dr. Maximo Viola offered the money he had set aside for a walking tour so the printing could go ahead, and Rizal repaid him when the remittance arrived.
     - Derbyshire records that the novel was printed in Berlin in 1887 in a limited edition, sent to Hong Kong and smuggled into the Philippines.
   works: [{ id: noli-me-tangere, relation: published }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1060–1066", claim: printed in Berlin in 1887; limited edition, excerpt: "But in 1887 Noli Me Tangere was printed in Berlin" }
     - { source: craig-1913, locator: "Ch. VI, l. 3851–3895", claim: writing in Berlin and Viola's loan }
+    - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1066–1072", claim: reading of the title as a cancer, excerpt: "the term is also applied in pathology to a malignant cancer which affects every bone and tissue in the body" }
 
 - id: dresden-1887
   title: Dresden with Maximo Viola
@@ -212,7 +214,7 @@
     - After the printing, Rizal and Viola toured Germany. In Dresden, Dr. A. B. Meyer of the Royal Saxony Ethnographical Institute received them.
     - At the Dresden art museum Rizal saw a "Prometheus Bound", which he later modelled from memory as a figure of his country.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3895–3910", claim: Dresden visit and Meyer }
 
@@ -227,7 +229,7 @@
     - Rizal and Viola stayed at the Hotel Roderkrebs and ate at Blumentritt's table. Rizal also addressed a gathering of tourists in the region.
     - Craig places the visit only "in Austrian territory", so this event has no map position.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VI, l. 3910–3925", claim: first meeting with Blumentritt in Austrian territory, excerpt: "In Austrian territory he first visited Doctor Ferdinand Blumentritt" }
 
@@ -238,13 +240,13 @@
   visit: vienna-1887
   periods: [reform-writing]
   summary: With an introduction from Blumentritt, Rizal and Viola are entertained by the Concordia Club in Vienna.
-  significance: The visit shows Rizal building a European network sympathetic to Philippine reform.
+  significance: Nordenfels wrote to Blumentritt to say how much he admired the young visitor's genius.
   narrative:
     - Carrying Blumentritt's letter of introduction to the novelist Nordenfels, Rizal and Viola went on to Vienna, where the Concordia Club entertained them.
   works: []
-  status: sourced
+  status: reviewed
   citations:
-    - { source: craig-1913, locator: "Ch. VI, l. 3930–3935", claim: Vienna visit and Concordia Club }
+    - { source: craig-1913, locator: "Ch. VI, l. 3930–3938", claim: "Vienna visit, Concordia Club and Nordenfels's reply" }
 
 - id: return-home-1887
   title: Home in Calamba; El Filibusterismo begun
@@ -258,7 +260,7 @@
     - Noli Me Tángere first circulated among Rizal's relatives. One cousin travelled to Calamba to accuse him of caricaturing her as Doña Victorina.
     - Craig dates the start of El Filibusterismo to October 1887, during this visit.
   works: [{ id: el-filibusterismo, relation: written }, { id: noli-me-tangere, relation: discussed }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4645–4646", claim: El Filibusterismo begun October 1887 in the Philippines, excerpt: "which he had begun in October of 1887 while on his visit to the Philippines" }
     - { source: craig-1913, locator: "Ch. VII, l. 3994–4000", claim: reaction of relatives in Kalamba }
@@ -270,12 +272,12 @@
   visit: hong-kong-1888
   periods: [reform-writing]
   summary: Leaving the Philippines again, Rizal stays briefly in Hong Kong, meets José María Basa and visits Macao.
-  significance: Basa, an exile of 1872, later helped circulate Rizal's work and the Liga plan.
+  significance: Rizal was impressed by Hong Kong's methods of education and the patriotism they fostered.
   narrative:
     - Rizal sailed for Hong Kong in February 1888. There he met José María Basa, an exile of 1872 who looked after Filipino students in the colony.
     - He compared Hong Kong's schools favourably with those at home and visited nearby Macao.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4046–4062", claim: "Hong Kong stay, Basa, Macao", excerpt: "He sailed for Hongkong in February of 1888" }
 
@@ -291,7 +293,7 @@
     - In Japan Rizal was invited to stay at the Spanish consulate. The Spanish minister in Tokyo offered him a position, which he declined.
     - He studied Japanese society and picked up the language. He later sailed from Yokohama for San Francisco with regret.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4064–4076", claim: Japan stay and departure from Yokohama, excerpt: "it was with regret that he sailed from Yokohama for San Francisco" }
 
@@ -307,7 +309,7 @@
     - Because of sickness on board, the ship was held in quarantine, though its valuable silk cargo was landed quickly. Rizal noted the contrast in his illustrated diary.
     - Once allowed ashore, he stayed at the Palace Hotel.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4098–4103", claim: quarantine and landing at San Francisco }
 
@@ -318,12 +320,12 @@
   visit: new-york-1888
   periods: [reform-writing]
   summary: Rizal crosses the United States by rail, through the Rocky Mountains, Chicago, Niagara Falls and Albany, and sails from New York.
-  significance: The journey informed his later remarks on America in "The Philippines a Century Hence".
+  significance: "His diary measures America against home: Niagara against the cascades of Laguna, the Hudson against the Pasig."
   narrative:
     - The overland journey took Rizal through the Rocky Mountains to Chicago, then to Niagara Falls, which he compared with the cascades of Laguna, and down the Hudson from Albany.
     - At New York he boarded the City of Rome for England.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4104–4128", claim: rail route and embarkation at New York, excerpt: "At New York, Rizal embarked on the City of Rome" }
 
@@ -339,7 +341,7 @@
     - Rizal first lodged with Dr. Antonio María Regidor, an exile of 1872. Recommended by Dr. Rost, he was admitted as a reader at the British Museum.
     - There he transcribed Morga's rare history, which his uncle had heard about from Sir John Bowring, and read widely on the islands' past.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4129–4134; l. 4212–4222", claim: London residence and Morga transcription, excerpt: "A copy of this rare book was in the British Museum and he gained admission as a reader there" }
 
@@ -350,14 +352,15 @@
   visit: null
   periods: [reform-writing]
   summary: Rizal's essay on the future of the Philippines runs serially in La Solidaridad, a fortnightly published in Madrid.
-  significance: The essay warned Spain that reform withheld would make separation likely.
+  significance: The essay asks whether the islands will stay with Spain or separate from the mother country, and what reforms would decide it.
   narrative:
     - The essay appeared in the Filipino fortnightly review La Solidaridad of Madrid, in issues from September 1889 to January 1890.
     - Madrid is shown as the place of publication. It is not evidence that Rizal was living there at the time.
   works: [{ id: filipinas-dentro-de-cien-anos, relation: published }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: rizal-century-hence-1912, locator: "Introduction, l. 77–79", claim: serial publication dates, excerpt: "published serially in the Filipino fortnightly review \"La Solidaridad\", of Madrid, running through the issues from September, 1889, to January, 1890." }
+    - { source: rizal-century-hence-1912, locator: "l. 394–397", claim: the essay's question of separation, excerpt: "Will they be separated from the mother country to live independently" }
 
 - id: morga-paris-1890
   title: Morga's history republished in Paris
@@ -371,7 +374,7 @@
     - In Paris, staying near his friend Valentín Ventura, Rizal had his reprint of Morga made, with copious notes and an introduction by Blumentritt.
     - The Indolence essay cites the edition as published in Paris by Garnier Hermanos in 1890.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4422–4428", claim: reprint of Morga made in Paris with Blumentritt's introduction }
     - { source: rizal-indolence-1913, locator: "l. 1510", claim: "publication by Garnier Hermanos, Paris, 1890", excerpt: "Paris, Libreria de Garnier Hermanos, 1890." }
@@ -384,13 +387,14 @@
   visit: brussels-1890
   periods: [reform-writing]
   summary: Rizal lives in Brussels, modelling sculpture and writing.
-  significance: Belgium gave him a cheaper and quieter base than Paris for his writing.
+  significance: Belgium remained his base; the next year he lived in Ghent, where he finished El Filibusterismo.
   narrative:
     - In May 1890 Rizal sent Valentín Ventura a statuette he had modelled in Brussels in place of a letter.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. V, l. 3199–3202", claim: in Brussels by May 1890, excerpt: "a statuette he modeled in Brussels and sent, in May, 1890, to Valentina Ventura" }
+    - { source: craig-1913, locator: "Ch. VII, l. 4636–4637", claim: residence in Ghent the following year, excerpt: "During most of the year Rizal's residence was in Ghent" }
 
 - id: indolence-serialized
   title: '"Sobre la indolencia de los filipinos" in La Solidaridad'
@@ -399,14 +403,15 @@
   visit: null
   periods: [reform-writing]
   summary: Rizal's essay on the causes of so-called Filipino indolence appears in five instalments in La Solidaridad.
-  significance: The essay concedes that indolence exists but locates its causes in climate, history and colonial misrule rather than in Filipino nature.
+  significance: Rizal concedes that indolence exists but treats it as the effect of the country's backwardness and troubles, not their cause.
   narrative:
     - The essay ran in La Solidaridad of Madrid in five instalments, from 15 July to 15 September 1890. It continued Rizal's argument with colonial writers who blamed Filipinos for their own condition.
     - Madrid is shown as the place of publication only.
   works: [{ id: sobre-la-indolencia, relation: published }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: rizal-indolence-1913, locator: "Introduction, l. 102–103", claim: "five instalments, 15 July–15 September 1890", excerpt: "in five installments, running from July 15 to September 15, 1890" }
+    - { source: rizal-indolence-1913, locator: "l. 243–252", claim: indolence as effect rather than cause, excerpt: "instead of holding it to be the cause of the backwardness and the trouble, we regard it as the effect of the trouble and the backwardness" }
 
 - id: madrid-redress-1890
   title: Madrid, seeking redress for Calamba
@@ -420,7 +425,7 @@
     - Early in August 1890 Rizal went to Madrid to seek redress for a wrong done to his family by Governor-General Valeriano Weyler.
     - Derbyshire records that the homes of Rizal's family, including his birthplace, were destroyed by military force while the dispute was still before the courts.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4493–4495", claim: journey to Madrid in August 1890, excerpt: "Early in August of 1890 Rizal went to Madrid to seek redress for a wrong done his family" }
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1222–1226", claim: destruction of family homes }
@@ -437,7 +442,7 @@
     - Rizal lived in Ghent for most of 1891 with a group of Filipinos. He briefly considered settling in Holland to study Malay-Polynesian languages, but gave up the plan because his parents would not leave the Philippines.
     - He finished El Filibusterismo there. Derbyshire notes that its dedication to the three priests executed in 1872 was one of the grounds of accusation in 1896.
   works: [{ id: el-filibusterismo, relation: written }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VII, l. 4636–4646", claim: Ghent residence and completion of the novel, excerpt: "During most of the year Rizal's residence was in Ghent" }
     - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 35–40", claim: dedication used as ground of accusation }
@@ -454,7 +459,7 @@
     - Rizal arrived in Hong Kong in the autumn of 1891 and practised medicine with marked success, especially in ophthalmology.
     - He asked the Captain-General's permission to move his relatives to Borneo, where the British had offered concessions. The request was refused.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. VIII, l. 4685–4687", claim: "arrival in Hong Kong, autumn 1891" }
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1213–1222", claim: medical practice and Borneo request, excerpt: "In 1891 he returned to Hongkong to practise medicine" }
@@ -471,7 +476,7 @@
     - Rizal landed with his sister without difficulty and obtained from Governor-General Despujol pardons for relatives facing deportation.
     - A few days after arriving he presented the constitution of La Liga Filipina. Craig describes it as a league to unite Filipinos of good character for economic advancement and education, urging resistance to oppression only by lawful means.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1240–1262", claim: "passport, return and Liga" }
     - { source: craig-1913, locator: "Ch. VIII, l. 4947–4955; Ch. IX, l. 5228–5233", claim: landing and aims of the Liga, excerpt: "the \"Liga Filipina,\" a league or association seeking to unite all Filipinos of good character" }
@@ -488,7 +493,7 @@
     - A few days after his return Rizal was arrested on the charge of having seditious literature in his baggage, and Despujol had him taken to Fort Santiago.
     - Without trial he was ordered deported to Dapitan on Mindanao's northern coast. Despujol ordered that copies of the decree be kept from him.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1270–1284", claim: "arrest, deportation without trial and decree" }
     - { source: craig-1913, locator: "Ch. VIII, l. 5102–5104", claim: taken to Fort Santiago }
@@ -509,7 +514,7 @@
     - With a Jesuit missionary he gathered local boys into a practical school, about twenty pupils including the house servants. He also put up a hospital and built a dam whose water was piped to the houses.
     - He took up polemics with his Jesuit friends by letter and worked on a study in English of the Tagalog verb.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1285–1296", claim: "parole, medicine, school and studies" }
     - { source: craig-1913, locator: "Ch. IX, l. 5400–5446", claim: "school, hospital and water system", excerpt: "this was really the first school of the type, combining the use of English, nature study and industrial instruction" }
@@ -526,7 +531,7 @@
     - Governor-General Blanco approved Rizal's request to serve in the military hospitals of Cuba. On the voyage from Dapitan he dined with a judge in Dumaguete and operated on a merchant's eyes in Cebu.
     - He reached Manila a day too late for the August mail steamer to Spain and waited on the cruiser Castilla. Blanco gave him a letter clearing him of any part in the uprising.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1498–1510", claim: "Cuba request, missed August steamer, Blanco's letter" }
     - { source: craig-1913, locator: "Ch. X, l. 6064–6090", claim: journey from Dapitan and wait on the Castilla }
@@ -542,7 +547,7 @@
   narrative:
     - The Isla de Panay left for Spain on 3 September 1896. At Singapore fellow travellers, among them Pedro P. Roxas, urged Rizal to land, but he refused, saying flight would look like a confession of guilt.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1510–1515", claim: departure on 3 September and refusal at Singapore, excerpt: "He was placed on the Isla de Panay when it left for Spain on September third" }
     - { source: craig-1913, locator: "Ch. X, l. 6145–6150", claim: Roxas leaves ship at Singapore }
@@ -576,7 +581,7 @@
     - On arrival in Barcelona Rizal was moved to the fortress of Montjuich. The Captain-General there was the same Despujol who had decreed his banishment four years earlier.
     - He was soon put aboard a ship bound for the Philippines with troops. Derbyshire names it the transport Colon.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. X, l. 6160–6168", claim: Montjuich and Despujol }
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1521–1526", claim: Montjuich and transport Colon }
@@ -593,7 +598,7 @@
     - Rizal reached Manila on 3 November and was taken to Fort Santiago. He was first held in a dungeon incommunicado, later in a small ground-floor cell he furnished himself.
     - Friends in London had tried to have him taken off the ship at Singapore, but the British authorities would not act against a Spanish warship.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. X, l. 6199–6202", claim: arrival 3 November and imprisonment, excerpt: "Rizal reached Manila on November 3 and was at once transferred to Fort Santiago" }
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1526–1532", claim: arrival on 3 November; failed writ at Singapore }
@@ -610,7 +615,7 @@
     - Dated Fort Santiago, 15 December 1896, the address condemned the rising as "absurd, savage, and plotted behind my back". It repeated Rizal's view that education and civic virtue must come before liberties.
     - The judge-advocate-general argued that Rizal objected only to the timing, not the aims, and recommended that the address not be made public.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: rizal-century-hence-1912, locator: "Rizal's Farewell Address, l. 1441–1497", claim: "text, date and official response", excerpt: "I place as a prior condition the education of the people" }
 
@@ -626,7 +631,7 @@
     - The court-martial sat in the Cuartel de España. Rizal could not have trained counsel and chose Lieutenant Luis Taviel de Andrade from a list of young officers.
     - After the tribunal found the charges proved, the death sentence was imposed. Polavieja confirmed it the next day and fixed the morning of 30 December for the execution.
   works: [{ id: el-filibusterismo, relation: context }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. X, l. 6288–6292", claim: court-martial in the Cuartel de España and defender }
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1538–1607", claim: "proceedings until the 26th, verdict and confirmation fixing 30 December" }
@@ -638,16 +643,17 @@
   visit: fort-santiago-1896
   periods: [trial-martyrdom]
   summary: On his last night Rizal composes the fourteen-stanza farewell to his country and hides it in an alcohol lamp.
-  significance: The poem became the best-known Filipino poem and was soon translated into Tagalog by Andrés Bonifacio.
+  significance: Wikisource credits the Tagalog translation, Pahimakas, to Andrés Bonifacio; all three versions are on this site.
   narrative:
     - Derbyshire writes that Rizal spent most of his last night composing a chain of verse. NHCP's catalogue describes the original as fourteen stanzas written before his execution.
     - A folded sheet was hidden in an alcohol cooking lamp given to his family. It was found at midnight after the execution, copied and sent to José María Basa in Hong Kong.
   works: [{ id: mi-ultimo-adios, relation: written }]
-  status: sourced
+  status: reviewed
   citations:
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1629–1632", claim: composed on last night }
     - { source: craig-1913, locator: "Ch. X, l. 6759–6775", claim: "hidden in an alcohol lamp, copied and sent to Basa" }
     - { source: nhcp-adios-record, locator: catalogue record, claim: "fourteen stanzas, written before execution" }
+    - { source: wikisource-tl-pahimakas, locator: "page header", claim: Tagalog translation credited to Andrés Bonifacio }
 
 - id: execution-bagumbayan
   title: Executed at Bagumbayan
@@ -656,13 +662,14 @@
   visit: bagumbayan-1896
   periods: [trial-martyrdom]
   summary: José Rizal is executed by firing squad on Bagumbayan Field on the morning of 30 December 1896.
-  significance: His execution galvanised the revolution and made him the national martyr of the Philippines.
+  significance: For weeks guards watched the grave, Craig writes, lest Filipinos take away relics of a martyr.
   narrative:
     - Early on the morning of 30 December 1896 Rizal was marched from Fort Santiago to Bagumbayan Field and shot.
     - Shortly before, he married Josephine Bracken, who had lived with him in Dapitan. Derbyshire takes this as evidence of his reconciliation with the Church.
   works: []
-  status: sourced
+  status: reviewed
   citations:
     - { source: craig-1913, locator: "Ch. X, l. 6561–6632", claim: march to Bagumbayan and date, excerpt: "early morning, December 30, 1896" }
     - { source: nhcp-marker, locator: marker text, claim: execution date }
     - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1622–1628", claim: marriage before execution }
+    - { source: craig-1913, locator: "Ch. X, l. 6672–6677", claim: guards over the grave, excerpt: "guards watched over the grave, lest Filipinos might come by night to steal away the body" }

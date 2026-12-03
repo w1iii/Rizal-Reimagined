@@ -227,7 +227,7 @@ export async function getWork(db: Queryable, id: string): Promise<WorkDetail> {
   if (!work) throw new HttpError(404, 'NOT_FOUND', `No work "${id}".`);
   const [sections, editions, citations, relatedEvents] = await Promise.all([
     db
-      .query(`SELECT id, number, label, title, summary FROM work_sections WHERE work_id = $1 ORDER BY number`, [id])
+      .query(`SELECT id, number, label, title, summary, locator FROM work_sections WHERE work_id = $1 ORDER BY number`, [id])
       .then((r) => r.rows),
     db
       .query(

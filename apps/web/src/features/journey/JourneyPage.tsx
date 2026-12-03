@@ -33,13 +33,6 @@ export function JourneyPage() {
       <PageHeader
         eyebrow="The historical atlas · 1861–1896"
         title="A Life Beyond Borders"
-        aside={
-          <>
-            Interactive historical edition
-            <br />
-            Public access · no login
-          </>
-        }
       >
         Follow José Rizal from Calamba to Madrid, Berlin, Tokyo, London and Dapitan. Choose a place,
         a date or press Play; every dispatch cites its sources.

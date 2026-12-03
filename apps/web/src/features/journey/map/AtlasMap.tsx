@@ -493,16 +493,16 @@ export const AtlasMap = forwardRef<AtlasHandle, Props>(function AtlasMap(
           </button>
         )}
       </div>
-      <div className="absolute z-10 left-2 bottom-2 right-14 sm:right-auto bg-surface/95 border border-border px-2 py-1 font-sans text-[0.6875rem] leading-snug text-ink">
-        <span className="inline-flex items-center gap-1 mr-2">
+      <div className="absolute z-10 left-2 bottom-2 right-14 sm:right-auto bg-surface/95 border border-border px-2 py-1 font-sans text-[0.75rem] sm:text-[0.8125rem] leading-snug text-ink">
+        <span className="inline-flex items-center gap-1 mr-2 whitespace-nowrap">
           <span aria-hidden="true" className="inline-block w-2.5 h-2.5 rounded-full bg-burgundy" />{' '}
           Place
         </span>
-        <span className="inline-flex items-center gap-1 mr-2">
+        <span className="inline-flex items-center gap-1 mr-2 whitespace-nowrap">
           <span aria-hidden="true" className="inline-block w-5 border-t-2 border-burgundy" />{' '}
           Documented path
         </span>
-        <span className="inline-flex items-center gap-1">
+        <span className="inline-flex items-center gap-1 whitespace-nowrap">
           <span
             aria-hidden="true"
             className="inline-block w-5 border-t-2 border-dashed border-burgundy"

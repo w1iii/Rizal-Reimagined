@@ -47,7 +47,7 @@ describe('journey and events', () => {
     const res = await request(app).get('/api/v1/journey').expect(200);
     const body = envelope(journeySchema).parse(res.body);
     expect(body.data.events).toHaveLength(release.events.length);
-    expect(body.meta).toMatchObject({ contentVersion: VERSION, source: 'api', releaseStatus: 'draft' });
+    expect(body.meta).toMatchObject({ contentVersion: VERSION, source: 'api', releaseStatus: 'reviewed' });
     expect(res.headers['cache-control']).toContain('max-age=60');
     expect(res.headers.etag).toBeTruthy();
   });

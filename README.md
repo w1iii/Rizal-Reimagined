@@ -2,7 +2,7 @@
 
 A public, no-login educational site on the life, writings and legacy of José Rizal (1861–1896): an interactive historical atlas with guided playback, biography, literary works (including *Mi último adiós* in Spanish, English and Tagalog), study portal with server-scored quizzes, decision dilemmas, and a references index.
 
-**Content status:** draft edition `2026-12-03-draft-1`. Every record cites a fetched source (public-domain texts and NHCP catalogue records). Nothing has been editorially reviewed yet; see [Content workflow](#content-workflow).
+**Content status:** reviewed edition `2026-12-03-reviewed-1`. Every record cites a fetched source (public-domain texts and NHCP records), and each claim was checked against its cited lines. The review was done by Claude at the project owner's request; see `content/release.yaml`. One event is marked disputed and shows both accounts. Every chapter of both novels has a summary written from Derbyshire's translation.
 
 The authoritative plan, decisions and acceptance gates are in [`PLAN.md`](PLAN.md).
 

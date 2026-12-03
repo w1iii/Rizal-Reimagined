@@ -7,14 +7,14 @@
   --color-surface: #f5efe4;
   --color-burgundy: #762930;
   --color-burgundy-dark: #591c24;
-  --color-ink: #27231e;
-  --color-muted: #65584a;
-  --color-sepia: #8b795e;
-  --color-border: #aa9a82;
-  --color-border-light: #d5c7b3;
+  --color-ink: #1d1915;
+  --color-muted: #4a3e31;
+  --color-sepia: #6e5c44;
+  --color-border: #8c7a61;
+  --color-border-light: #c2b096;
   --color-map-land: #e0d0b4;
   --color-map-water: #eee4cf;
-  --color-control-border: #89765f;
+  --color-control-border: #6a5843;
 
   --font-display: 'Playfair Display Variable', 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
@@ -31,6 +31,8 @@
   }
   html {
     -webkit-text-size-adjust: 100%;
+    /* 18px base when the browser default is 16px; respects user font settings. */
+    font-size: 112.5%;
   }
   body {
     margin: 0;
@@ -117,15 +119,15 @@
 
   .eyebrow {
     font-family: var(--font-sans);
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--color-burgundy);
   }
   .meta {
     font-family: var(--font-sans);
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
     line-height: 1.5;
     color: var(--color-muted);
     font-variant-numeric: tabular-nums;
@@ -208,7 +210,7 @@
     background: var(--color-surface);
     border-radius: 0;
     font-family: var(--font-sans);
-    font-size: 0.9375rem;
+    font-size: 1rem;
   }
   .field::placeholder {
     color: var(--color-muted);
@@ -226,9 +228,9 @@
   .chip {
     display: inline-block;
     font-family: var(--font-sans);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     padding: 0.15rem 0.45rem;
     border: 1px solid var(--color-control-border);
@@ -339,7 +341,7 @@
   transform: translateY(-50%);
   padding: 1px 5px;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.02em;
   color: var(--color-ink);
@@ -366,7 +368,7 @@
   border: 2px solid var(--color-surface);
   background: var(--color-burgundy-dark);
   color: var(--color-surface);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   box-shadow: 0 0 0 1px var(--color-burgundy-dark);
   cursor: pointer;
@@ -384,7 +386,7 @@
   transform: translateY(-50%);
   padding: 1px 5px;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--color-surface);
   background: var(--color-burgundy);

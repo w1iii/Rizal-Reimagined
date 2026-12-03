@@ -96,7 +96,7 @@ export function ReferencesPage() {
               </div>
               <div>
                 <h2 className="text-xl m-0">{r.title}</h2>
-                <p className="m-0 text-[0.9375rem]">
+                <p className="m-0 text-[1rem]">
                   {[r.author, r.publisher].filter(Boolean).join(' · ')}
                 </p>
                 <p className="m-0 meta">
@@ -106,7 +106,7 @@ export function ReferencesPage() {
                 </p>
                 {r.notes && <p className="m-0 meta">{r.notes}</p>}
                 {r.url && <ExternalSource href={r.url}>{new URL(r.url).hostname}</ExternalSource>}
-                <span className="block font-mono text-xs text-muted mt-1">{r.id}</span>
+                <span className="block font-mono text-sm text-muted mt-1">{r.id}</span>
               </div>
             </li>
           ))}

@@ -189,7 +189,7 @@ function QuizBody({ quiz, meta, onReload }: { quiz: PublicQuiz; meta: Parameters
                       {c.correct ? 'Correct.' : c.answered ? 'Not quite.' : 'Not answered.'}{' '}
                       {!c.correct && <span className="font-normal">Answer: {c.acceptedAnswer}</span>}
                     </p>
-                    <p className="m-0 text-[0.9375rem]">{c.explanation}</p>
+                    <p className="m-0 text-[1rem]">{c.explanation}</p>
                     <CitationList citations={c.citations} title="Evidence" />
                   </m.div>
                 )}

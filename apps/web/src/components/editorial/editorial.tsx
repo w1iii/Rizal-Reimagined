@@ -45,7 +45,7 @@ export function CitationList({ citations, title = 'Sources' }: { citations: Cita
   return (
     <section aria-label={title} className="mt-4">
       <h3 className="eyebrow m-0 mb-2">{title}</h3>
-      <ol className="m-0 pl-5 flex flex-col gap-2 text-[0.9375rem] leading-snug">
+      <ol className="m-0 pl-5 flex flex-col gap-2 text-[1rem] leading-snug">
         {citations.map((c, i) => (
           <li key={`${c.sourceId}-${i}`}>
             <Link to={`/references#ref-${c.sourceId}`} className="font-semibold">
@@ -66,7 +66,7 @@ export function VariantList({ variants }: { variants: ClaimVariant[] }) {
   return (
     <section aria-label="Alternative accounts" className="mt-4 border-l-4 border-burgundy pl-3">
       <h3 className="eyebrow m-0 mb-1">Alternative accounts</h3>
-      <ul className="m-0 pl-4 flex flex-col gap-2 text-[0.9375rem]">
+      <ul className="m-0 pl-4 flex flex-col gap-2 text-[1rem]">
         {variants.map((v) => (
           <li key={`${v.claimKey}-${v.sourceId}`}>
             {v.alternative}{' '}

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import type { StudyGuide } from '@rizal/contracts';
 import { CitationList, Disclosure, PageHeader } from '../../components/editorial/editorial';
-import { EmptyState, ErrorState, SkeletonLines, SourceBadge } from '../../components/feedback/feedback';
+import { ErrorState, SkeletonLines, SourceBadge } from '../../components/feedback/feedback';
 import { EditorialReveal, RevealItem } from '../../components/motion/motion';
 import { useGuides, useQuizzes } from '../../lib/queries';
 import { QuizRunner } from './QuizRunner';
@@ -83,13 +83,13 @@ export function StudyPage() {
             </EditorialReveal>
           )}
 
-          <h2 className="text-[1.75rem] border-b-[3px] border-double border-ink pb-1 mt-10">Team reflections</h2>
-          {reflections.length ? (
-            reflections.map((r) => <GuideSection key={r.id} section={r} />)
-          ) : (
-            <EmptyState title="Reflections are being written">
-              Team reflections will be published under their authors’ names once written and approved. None are generated for them.
-            </EmptyState>
+          {reflections.length > 0 && (
+            <>
+              <h2 className="text-[1.75rem] border-b-[3px] border-double border-ink pb-1 mt-10">Team reflections</h2>
+              {reflections.map((r) => (
+                <GuideSection key={r.id} section={r} />
+              ))}
+            </>
           )}
           <div className="mt-4">
             <SourceBadge meta={guides.data?.meta} />

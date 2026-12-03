@@ -1,6 +1,6 @@
 # Rizal Reimagined — Development Plan
 
-Status: implemented locally through the functional phases on 2026-12-03 (no hosting, per user instruction); draft content awaiting editorial review. See "Implementation status" in Section 13. Audit date: 2026-12-03.
+Status: implemented locally through the functional phases on 2026-12-03 (no hosting, per user instruction); content release `2026-12-03-reviewed-1` reviewed by Claude at the user's request (human historian sign-off still advisable). See "Implementation status" in Section 13. Audit date: 2026-12-03.
 
 ## Inputs and decisions
 
@@ -1401,8 +1401,8 @@ Executed evidence (all run 2026-12-03 on Node 26.7.0, PostgreSQL 18 local cluste
 | --- | --- |
 | `npm run lint`, `npm run typecheck` | Pass (all workspaces + e2e) |
 | `npm test` | 9 contracts + 21 web unit/UI tests pass |
-| `npm run test:api` | 43 pass: content-loader unit, Supertest API, real-PostgreSQL migration/seed/constraint tests |
-| `npx playwright test` | 36 desktop (1440×900) + 18 mobile (375×812) pass, real MapLibre via SwiftShader, axe WCAG 2.2 AA scan with zero serious/critical findings on all routes |
+| `npm run test:api` | 45 pass (incl. reviewed-release and chapter-summary checks): content-loader unit, Supertest API, real-PostgreSQL migration/seed/constraint tests |
+| `npx playwright test` | 54 pass (one mobile-only test skipped on desktop), real MapLibre via SwiftShader, axe WCAG 2.2 AA scan with zero serious/critical findings on all routes |
 | `npm run content:validate` | 40 events, 21 locations, 29 visits, 27 segments, 5 works, 4 guides, 2 quizzes, 2 dilemmas, 14 sources |
 | `npm run snapshot:validate` | 55 files schema-valid, no answer-key fields, version matches release |
 | `npm run build` | Pass. Gzip: main JS 207 KB (target 200 KB — 7 KB over), MapLibre chunk 306 KB, Motion features 17 KB async, journey bootstrap JSON 12 KB, atlas geometry 415 KB |
@@ -1418,7 +1418,14 @@ Deviations from this plan, each deliberate:
 
 Known gaps (not claimed as done):
 
-- Content: all 40 events are `sourced`, none `reviewed`; 5 of 64 Noli and 4 of 39 Fili chapter summaries written; no team reflections; no historical images (media tables exist, empty); coordinates are approximate city centres awaiting independent verification.
+Editorial review (2026-12-03, by Claude at the user's request "finish all editorial review"):
+
+- Every quoted excerpt (50) was matched verbatim against the cached Gutenberg/Wikisource text; every unquoted citation (76) was read at its line range against the claim; the NHCP marker and catalogue records were re-read online.
+- Unsupported wording was rewritten or removed: 12 event "significance" lines, 4 work "significance" passages and one quiz explanation ("now Rizal Park" → Craig's "now called the Luneta"); new citations were added for every replacement.
+- 39 events are `reviewed`; `arrest-at-sea-1896` stays `disputed` (Port Said vs Suez) with both accounts shown. `content/release.yaml` records who reviewed and how.
+- All 64 Noli and 39 Fili chapter summaries were written from Derbyshire's chapter text (read in condensed form, with specific facts checked in the full text) and carry chapter/line locators shown on the work pages.
+
+- Content: no team reflections; no historical images (media tables exist, empty); coordinates are approximate city centres awaiting independent verification.
 - Main JS bundle 7 KB over the provisional 200 KB gzip target (React DOM, React Router, Zod and Motion dominate; moving client validation to `zod/mini` is the likely fix).
 - Not performed: Lighthouse/Core Web Vitals measurement, real-device touch testing, manual screen-reader pass, Firefox/WebKit runs, SQL `EXPLAIN ANALYZE` at volume, dependency licence audit, hosting, backup/restore rehearsal.
 - `docs/ARCHITECTURE.md` and `docs/DESIGN_SYSTEM.md` remain pre-review notes; this file wins on conflicts.

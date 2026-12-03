@@ -9,8 +9,13 @@ import { EASE, InkDivider } from '../../components/motion/motion';
 import { ApiError } from '../../lib/api';
 import { useWork } from '../../lib/queries';
 import { NotFound } from '../NotFound';
+import { ChapterCarousel } from './ChapterCarousel';
 
-const LANG: Record<Edition['language'], string> = { es: 'Spanish (original)', en: 'English', tl: 'Tagalog' };
+const LANG: Record<Edition['language'], string> = {
+  es: 'Spanish (original)',
+  en: 'English',
+  tl: 'Tagalog',
+};
 
 function PoemReader({ editions }: { editions: Edition[] }) {
   const withText = editions.filter((e) => e.text);
@@ -40,7 +45,12 @@ function PoemReader({ editions }: { editions: Edition[] }) {
               onClick={() => setActive(e.id)}
               onKeyDown={(ev) => {
                 const i = withText.findIndex((x) => x.id === current.id);
-                const next = ev.key === 'ArrowRight' ? withText[(i + 1) % withText.length] : ev.key === 'ArrowLeft' ? withText[(i - 1 + withText.length) % withText.length] : null;
+                const next =
+                  ev.key === 'ArrowRight'
+                    ? withText[(i + 1) % withText.length]
+                    : ev.key === 'ArrowLeft'
+                      ? withText[(i - 1 + withText.length) % withText.length]
+                      : null;
                 if (next) {
                   ev.preventDefault();
                   setActive(next.id);
@@ -54,7 +64,12 @@ function PoemReader({ editions }: { editions: Edition[] }) {
         </div>
         {original && current.language !== 'es' && (
           <label className="meta inline-flex items-center gap-2 pb-2 min-h-[44px]">
-            <input type="checkbox" checked={parallel} onChange={(e) => setParallel(e.target.checked)} className="w-5 h-5 accent-[var(--color-burgundy)]" />
+            <input
+              type="checkbox"
+              checked={parallel}
+              onChange={(e) => setParallel(e.target.checked)}
+              className="w-5 h-5 accent-[var(--color-burgundy)]"
+            />
             Show beside the Spanish original
           </label>
         )}
@@ -62,10 +77,12 @@ function PoemReader({ editions }: { editions: Edition[] }) {
       <div id="poem-panel" role="tabpanel" aria-labelledby={tab(current)} className="pt-4">
         <p className="meta mt-0">
           {current.title}
-          {current.translator ? `, translated by ${current.translator}` : ''} ({current.year}). {current.rights} Source: {current.sourceTitle}
+          {current.translator ? `, translated by ${current.translator}` : ''} ({current.year}).{' '}
+          {current.rights} Source: {current.sourceTitle}
           {current.url && (
             <>
-              {' '}· <ExternalSource href={current.url}>source text</ExternalSource>
+              {' '}
+              · <ExternalSource href={current.url}>source text</ExternalSource>
             </>
           )}
         </p>
@@ -75,7 +92,9 @@ function PoemReader({ editions }: { editions: Edition[] }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1, transition: { duration: 0.25, ease: EASE } }}
             exit={{ opacity: 0, transition: { duration: 0.1 } }}
-            className={parallel && original && current.language !== 'es' ? 'grid md:grid-cols-2 gap-8' : ''}
+            className={
+              parallel && original && current.language !== 'es' ? 'grid md:grid-cols-2 gap-8' : ''
+            }
           >
             {parallel && original && current.language !== 'es' && <Stanzas edition={original} />}
             <Stanzas edition={current} />
@@ -90,7 +109,10 @@ function Stanzas({ edition }: { edition: Edition }) {
   return (
     <div lang={edition.language === 'tl' ? 'tl' : edition.language} className="font-serif">
       {edition.language === 'tl' && (
-        <p className="meta">Bonifacio’s translation uses twenty-eight quatrains for Rizal’s fourteen stanzas; spelling follows the Wikisource transcription.</p>
+        <p className="meta">
+          Bonifacio’s translation uses twenty-eight quatrains for Rizal’s fourteen stanzas; spelling
+          follows the Wikisource transcription.
+        </p>
       )}
       {edition.text!.map((s, i) => (
         <p key={i} className="whitespace-pre-line mb-5 leading-relaxed">
@@ -104,7 +126,12 @@ function Stanzas({ edition }: { edition: Edition }) {
 export function WorkPage() {
   const { id = '' } = useParams();
   const q = useWork(id);
-  if (q.isError && q.error instanceof ApiError && (q.error.status === 404 || q.error.status === 400)) return <NotFound />;
+  if (
+    q.isError &&
+    q.error instanceof ApiError &&
+    (q.error.status === 404 || q.error.status === 400)
+  )
+    return <NotFound />;
   const w = q.data?.data;
   return (
     <div className="wrap">
@@ -116,15 +143,25 @@ export function WorkPage() {
           <SkeletonLines lines={10} />
         </div>
       )}
-      {q.isError && <ErrorState title="This work could not be loaded" error={q.error} onRetry={() => q.refetch()} />}
+      {q.isError && (
+        <ErrorState
+          title="This work could not be loaded"
+          error={q.error}
+          onRetry={() => q.refetch()}
+        />
+      )}
       {w && (
         <article>
-          <PageHeader eyebrow={`${w.genre} · ${w.dateLabel}`} title={w.title} aside={w.englishTitle}>
+          <PageHeader
+            eyebrow={`${w.genre} · ${w.dateLabel}`}
+            title={w.title}
+            aside={w.englishTitle}
+          >
             <span lang="en">{w.summary}</span>
           </PageHeader>
           <InkDivider className="mb-6" />
-          <div className="grid lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-10">
-            <div>
+          <div className="grid grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-10">
+            <div className="min-w-0">
               <h2 className="text-[1.5rem] mt-0 mb-2">Historical context</h2>
               <div className="prose-rizal measure">
                 {w.context.map((p, i) => (
@@ -139,7 +176,10 @@ export function WorkPage() {
                   <h2 id="chars" className="text-[1.5rem] mt-8 mb-2">
                     Characters and readings
                   </h2>
-                  <p className="meta">Roles are drawn from the text. “Often read as” lines are interpretations, not Rizal’s stated intentions.</p>
+                  <p className="meta">
+                    Roles are drawn from the text. “Often read as” lines are interpretations, not
+                    Rizal’s stated intentions.
+                  </p>
                   <dl className="m-0">
                     {w.characters.map((c) => (
                       <div key={c.name} className="border-b border-border py-2">
@@ -162,17 +202,23 @@ export function WorkPage() {
                     Chapter guide
                   </h2>
                   <p className="meta">
-                    Chapter titles follow Derbyshire’s 1912 translation. {w.sections.filter((s) => s.summary).length} of {w.sections.length} chapter summaries are written so far.
+                    {(() => {
+                      const written = w.sections.filter((s) => s.summary).length;
+                      const edition = w.editions.find((e) => e.language === 'en');
+                      return (
+                        <>
+                          Chapter titles and summaries follow{' '}
+                          {edition ? <cite>{edition.title}</cite> : 'the English translation'}
+                          {edition?.translator ? ` (${edition.translator}, ${edition.year})` : ''}.
+                          Each summary was written from that chapter’s text; the line number points
+                          to the chapter in the cited Project Gutenberg edition.
+                          {written < w.sections.length &&
+                            ` ${written} of ${w.sections.length} chapter summaries are written so far.`}
+                        </>
+                      );
+                    })()}
                   </p>
-                  <ol className="m-0 p-0 list-none columns-1 md:columns-2 gap-8">
-                    {w.sections.map((s) => (
-                      <li key={s.id} className="break-inside-avoid border-b border-border-light py-2">
-                        <span className="meta mr-2">{s.label === 'Epilogue' ? 'Epilogue' : s.number}</span>
-                        <span className="font-semibold">{s.title}</span>
-                        {s.summary ? <p className="m-0 text-[0.9375rem]">{s.summary}</p> : <p className="m-0 meta">Summary pending.</p>}
-                      </li>
-                    ))}
-                  </ol>
+                  <ChapterCarousel sections={w.sections} />
                 </section>
               )}
             </div>
@@ -189,7 +235,7 @@ export function WorkPage() {
                 <h2 className="eyebrow">Editions</h2>
                 <ul className="m-0 p-0 list-none flex flex-col gap-3">
                   {w.editions.map((e) => (
-                    <li key={e.id} className="text-[0.9375rem]">
+                    <li key={e.id} className="text-[1rem]">
                       <span className="font-semibold">{e.title}</span>
                       <span className="block meta">
                         {LANG[e.language]}
@@ -207,7 +253,8 @@ export function WorkPage() {
                   <ul className="m-0 p-0 list-none flex flex-col gap-1">
                     {w.relatedEvents.map((e) => (
                       <li key={e.id}>
-                        <Link to={`/?event=${e.id}`}>{e.title}</Link> <span className="meta">{e.dateLabel}</span>
+                        <Link to={`/?event=${e.id}`}>{e.title}</Link>{' '}
+                        <span className="meta">{e.dateLabel}</span>
                       </li>
                     ))}
                   </ul>

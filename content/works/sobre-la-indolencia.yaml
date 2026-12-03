@@ -16,8 +16,8 @@ themes:
 context:
   - Published in five instalments in La Solidaridad of Madrid, 15 July to 15 September 1890, continuing Rizal's annotations to Morga's history.
 significance: >-
-  The essay is an early Filipino argument that the conditions of colonial rule, not the
-  character of the colonised, explain what colonisers condemned.
+  Rizal turns the colonial charge around: indolence, he writes, is the effect of the country's
+  backwardness and troubles, not their cause.
 characters: []
 sections: []
 editions:
@@ -31,5 +31,6 @@ editions:
     url: https://www.gutenberg.org/ebooks/6885
 citations:
   - { source: rizal-indolence-1913, locator: "Introduction, l. 102–104", claim: serial publication and relation to the Morga annotations, excerpt: "It was a continuation of Rizal's" }
+  - { source: rizal-indolence-1913, locator: "l. 243–252", claim: indolence as effect rather than cause, excerpt: "instead of holding it to be the cause of the backwardness and the trouble, we regard it as the effect of the trouble and the backwardness" }
   - { source: rizal-indolence-1913, locator: "l. 270–284", claim: climate argument, excerpt: "A hot, climate requires of the individual quiet and rest" }
   - { source: rizal-indolence-1913, locator: "l. 1130–1136", claim: education of the native as the principal cause, excerpt: "the training of the native is brutalizing, depressive and antihuman" }
