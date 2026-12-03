@@ -14,6 +14,13 @@ for (const route of ROUTES) {
   });
 }
 
+test('cluster accessible name matches its visible label', async ({ page }) => {
+  await page.goto('/');
+  const cluster = page.locator('.atlas-cluster').first();
+  await expect(cluster).toBeAttached();
+  await expect(cluster).toHaveAccessibleName(await cluster.innerText());
+});
+
 test('skip link moves focus to main content', async ({ page }) => {
   await page.goto('/works');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
