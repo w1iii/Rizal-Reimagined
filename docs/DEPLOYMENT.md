@@ -4,8 +4,8 @@ Order matters: database → API → web → CORS.
 
 ## 1. Neon (PostgreSQL)
 1. Create a project at console.neon.tech (region near Singapore). Database `rizal`.
-2. **Roles** → create `rizal_api` (read-only role used by the API). The owner role Neon creates is the migrator.
-3. Copy two connection strings (pooled, `sslmode=require`): owner → `DATABASE_URL`, `rizal_api` → `API_DATABASE_URL`.
+2. Create `rizal_api` **with SQL as the owner** (`create role rizal_api login password '…'`). Roles made in the Neon console or CLI join `neon_superuser` and can write. The owner role Neon creates is the migrator.
+3. Copy two connection strings (`sslmode=require`; use the direct, non-pooler host for the API): owner → `DATABASE_URL`, `rizal_api` → `API_DATABASE_URL`.
 4. From this machine, migrate and seed (create `rizal_api` *before* migrating — the migration grants it SELECT):
    ```sh
    DATABASE_URL='<owner url>' npm run db:migrate
@@ -20,7 +20,8 @@ Order matters: database → API → web → CORS.
 
 ## 3. Vercel (web)
 ```sh
-vercel link            # new project, root = repo root (vercel.json is there)
+vercel link --yes --project rizal-reimagined   # from the repo root
+vercel project update rizal-reimagined --root-directory apps/web --framework vite --node-version 26.x
 vercel env add VITE_API_BASE_URL production   # https://<service>.onrender.com
 vercel --prod
 ```
