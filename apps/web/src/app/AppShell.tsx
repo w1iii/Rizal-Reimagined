@@ -116,6 +116,7 @@ function Footer() {
     <footer className="wrap mt-16 mb-8">
       <div className="rule-double pt-4 flex flex-col md:flex-row md:justify-between gap-2 meta">
         <Link to="/references">Sources &amp; credits</Link>
+        <span>Created by Lomugdang - Asis - Rendal</span>
       </div>
     </footer>
   );
