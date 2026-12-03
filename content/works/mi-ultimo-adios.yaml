@@ -1,0 +1,54 @@
+id: mi-ultimo-adios
+title: Mi último adiós
+englishTitle: My Last Farewell
+genre: poem
+date: { start: { year: 1896, month: 12 }, precision: month }
+summary: >-
+  A farewell of fourteen five-line stanzas addressed to the Philippines, written on the eve of
+  Rizal's execution. The speaker gives his life gladly for the dawn of his country's
+  redemption and asks to be remembered in prayer.
+themes:
+  - Love of country and self-sacrifice
+  - Death as rest and as offering
+  - Hope for redemption and freedom
+  - Memory and oblivion
+context:
+  - Derbyshire writes that Rizal spent most of his last night composing the verses. Craig recounts how the sheet was hidden in an alcohol cooking lamp and found by his family after the execution.
+  - Andrés Bonifacio's Tagalog translation renders the fourteen stanzas as twenty-eight quatrains.
+significance: >-
+  The poem is the best-known work of Philippine literature and is read in the original Spanish,
+  in Tagalog and in English.
+characters: []
+sections: []
+editions:
+  - id: adios-es-original
+    language: es
+    title: Mi último adiós
+    translator: null
+    year: "1896"
+    rights: Public domain.
+    source: wikisource-es-adios
+    url: https://es.wikisource.org/wiki/Mi_%C3%BAltimo_adi%C3%B3s
+    textFile: ../texts/mi-ultimo-adios.es.txt
+  - id: adios-en-derbyshire
+    language: en
+    title: My Last Farewell
+    translator: Charles E. Derbyshire
+    year: "1913"
+    rights: Public domain in the United States (printed in Craig, 1913).
+    source: craig-1913
+    url: https://www.gutenberg.org/ebooks/6867
+    textFile: ../texts/mi-ultimo-adios.en.txt
+  - id: adios-tl-bonifacio
+    language: tl
+    title: Pahimakas ni Dr. José Rizal
+    translator: Andrés Bonifacio
+    year: "1905"
+    rights: Public domain.
+    source: wikisource-tl-pahimakas
+    url: https://tl.wikisource.org/wiki/Pahimakas_ni_Dr._Jos%C3%A9_Rizal
+    textFile: ../texts/mi-ultimo-adios.tl.txt
+citations:
+  - { source: nhcp-adios-record, locator: catalogue record, claim: fourteen stanzas written before execution }
+  - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1629–1632", claim: composed on his last night }
+  - { source: craig-1913, locator: "Ch. X, l. 6759–6780", claim: hidden in an alcohol lamp; Derbyshire translation printed, excerpt: "The following translation of these verses was made by Charles Derbyshire" }

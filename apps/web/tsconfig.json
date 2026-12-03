@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client", "node", "geojson"],
+    "noEmit": true,
+    "paths": { "@rizal/contracts": ["../../packages/contracts/src/index.ts"] }
+  },
+  "include": ["src", "vite.config.ts"]
+}

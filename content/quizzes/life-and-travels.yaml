@@ -1,0 +1,106 @@
+id: life-and-travels
+title: Life and travels
+topic: Biography
+description: Multiple-choice and identification questions on Rizal's life, drawn from the cited chronology.
+questions:
+  - id: birth-date
+    kind: mcq
+    prompt: On what date was José Rizal born in Calamba?
+    points: 1
+    options:
+      - { id: a, label: 19 June 1861, correct: true }
+      - { id: b, label: 30 December 1861 }
+      - { id: c, label: 19 June 1872 }
+      - { id: d, label: 3 November 1861 }
+    explanation: Craig and the NHCP marker both give 19 June 1861.
+    citations:
+      - { source: craig-1913, locator: "Ch. IV, l. 2268", claim: birth date }
+      - { source: nhcp-marker, locator: marker text, claim: birth date }
+
+  - id: passport-name
+    kind: identification
+    prompt: Under what name was Rizal's 1882 passport issued when he left secretly for Europe?
+    points: 1
+    accepted: [Jose Mercado, José Mercado]
+    explanation: Craig records that the passport was in the name of Jose Mercado, obtained by a distant relative.
+    citations:
+      - { source: craig-1913, locator: "Ch. V, l. 3435–3438", claim: passport name }
+
+  - id: noli-printed
+    kind: mcq
+    prompt: In which city was Noli Me Tángere printed in 1887?
+    points: 1
+    options:
+      - { id: a, label: Madrid }
+      - { id: b, label: Paris }
+      - { id: c, label: Berlin, correct: true }
+      - { id: d, label: Ghent }
+    explanation: Derbyshire writes that in 1887 the novel was printed in Berlin. Craig adds that the latter half was written there.
+    citations:
+      - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1060–1062", claim: printed in Berlin }
+
+  - id: viola
+    kind: identification
+    prompt: Which countryman lent Rizal the money to print Noli Me Tángere?
+    points: 1
+    accepted: [Maximo Viola, Máximo Viola, Dr. Maximo Viola, Doctor Maximo Viola, Viola]
+    explanation: Dr. Maximo Viola offered the money he had saved for a walking tour, and Rizal repaid him when funds arrived from home.
+    citations:
+      - { source: craig-1913, locator: "Ch. VI, l. 3880–3893", claim: Viola's loan }
+
+  - id: morga-library
+    kind: mcq
+    prompt: Where did Rizal transcribe Antonio de Morga's history of the Philippines?
+    points: 1
+    options:
+      - { id: a, label: "The British Museum, London", correct: true }
+      - { id: b, label: "The Royal Library, Berlin" }
+      - { id: c, label: The University of Santo Tomas library }
+      - { id: d, label: "The Bibliothèque nationale, Paris" }
+    explanation: Craig says a copy was in the British Museum, where Rizal was admitted as a reader on Dr. Rost's recommendation.
+    citations:
+      - { source: craig-1913, locator: "Ch. VII, l. 4212–4218", claim: British Museum }
+
+  - id: liga
+    kind: identification
+    prompt: Name the association Rizal founded in Manila in 1892 to unite Filipinos for economic progress by lawful means.
+    points: 1
+    accepted: [La Liga Filipina, Liga Filipina, the Liga Filipina]
+    explanation: La Liga Filipina sought unity, mutual aid and education, and urged resistance to oppression only by lawful means.
+    citations:
+      - { source: craig-1913, locator: "Ch. IX, l. 5228–5233", claim: aims of the Liga }
+
+  - id: exile-place
+    kind: mcq
+    prompt: Where was Rizal deported in 1892?
+    points: 1
+    options:
+      - { id: a, label: Mindoro }
+      - { id: b, label: "Dapitan, Mindanao", correct: true }
+      - { id: c, label: Guam }
+      - { id: d, label: Jolo }
+    explanation: He was ordered deported to Dapitan, on Mindanao's northern coast, without trial.
+    citations:
+      - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1270–1278", claim: deportation to Dapitan }
+
+  - id: cuba
+    kind: mcq
+    prompt: Why did Rizal leave Dapitan in 1896?
+    points: 1
+    options:
+      - { id: a, label: He escaped by boat to Hong Kong. }
+      - { id: b, label: He was summoned to stand trial in Manila. }
+      - { id: c, label: He had volunteered to serve as a physician in Cuba's military hospitals., correct: true }
+      - { id: d, label: He was pardoned and returned to Calamba. }
+    explanation: Governor-General Blanco approved his request to serve as a doctor in Cuba. He reached Manila too late for the August mail steamer.
+    citations:
+      - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1498–1505", claim: Cuba request }
+
+  - id: execution-place
+    kind: identification
+    prompt: Name the field in Manila where Rizal was executed on 30 December 1896.
+    points: 1
+    accepted: [Bagumbayan, Bagumbayan Field]
+    explanation: Craig and Derbyshire both name Bagumbayan Field, now Rizal Park.
+    citations:
+      - { source: craig-1913, locator: "Ch. X, l. 6561", claim: Bagumbayan }

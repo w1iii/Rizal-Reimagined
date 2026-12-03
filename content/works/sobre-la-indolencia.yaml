@@ -1,0 +1,35 @@
+id: sobre-la-indolencia
+title: Sobre la indolencia de los filipinos
+englishTitle: The Indolence of the Filipino
+genre: essay
+date: { start: { year: 1890, month: 7, day: 15 }, end: { year: 1890, month: 9, day: 15 }, precision: range }
+summary: >-
+  Rizal answers colonial writers who blamed Filipinos for laziness. He grants that indolence
+  exists, but argues that it is an effect, not a racial trait: of a hot climate that calls for
+  rest, and above all of historical misfortune, misgovernment and an education of the native
+  that he calls "brutalizing, depressive and antihuman".
+themes:
+  - Colonial causes of social problems
+  - Critique of racial explanations
+  - Education and self-respect
+  - History as evidence
+context:
+  - Published in five instalments in La Solidaridad of Madrid, 15 July to 15 September 1890, continuing Rizal's annotations to Morga's history.
+significance: >-
+  The essay is an early Filipino argument that the conditions of colonial rule, not the
+  character of the colonised, explain what colonisers condemned.
+characters: []
+sections: []
+editions:
+  - id: indolence-derbyshire
+    language: en
+    title: The Indolence of the Filipino
+    translator: Charles E. Derbyshire
+    year: "1913"
+    rights: Public domain in the United States.
+    source: rizal-indolence-1913
+    url: https://www.gutenberg.org/ebooks/6885
+citations:
+  - { source: rizal-indolence-1913, locator: "Introduction, l. 102–104", claim: serial publication and relation to the Morga annotations, excerpt: "It was a continuation of Rizal's" }
+  - { source: rizal-indolence-1913, locator: "l. 270–284", claim: climate argument, excerpt: "A hot, climate requires of the individual quiet and rest" }
+  - { source: rizal-indolence-1913, locator: "l. 1130–1136", claim: education of the native as the principal cause, excerpt: "the training of the native is brutalizing, depressive and antihuman" }

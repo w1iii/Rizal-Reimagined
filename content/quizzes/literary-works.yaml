@@ -1,0 +1,97 @@
+id: literary-works
+title: The literary works
+topic: Works
+description: Questions on the novels, the poem and the two essays.
+questions:
+  - id: noli-protagonist
+    kind: identification
+    prompt: Name the young protagonist of Noli Me Tángere who returns from seven years in Europe.
+    points: 1
+    accepted: [Ibarra, Crisostomo Ibarra, Crisóstomo Ibarra, Juan Crisostomo Ibarra, Juan Crisóstomo Ibarra]
+    explanation: Juan Crisóstomo Ibarra returns to find his father dead in prison after a quarrel with Padre Dámaso.
+    citations:
+      - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 58–64", claim: Ibarra's return }
+
+  - id: simoun
+    kind: mcq
+    prompt: In El Filibusterismo, who is the jeweller Simoun?
+    points: 1
+    options:
+      - { id: a, label: Elías in disguise }
+      - { id: b, label: Ibarra in disguise, correct: true }
+      - { id: c, label: Padre Florentino's nephew }
+      - { id: d, label: A Spanish official from Madrid }
+    explanation: In chapter VII Basilio recognises Simoun as Ibarra.
+    citations:
+      - { source: derbyshire-rg-1912, locator: "Ch. VII, l. 2114–2122", claim: Simoun is Ibarra }
+
+  - id: fili-dedication
+    kind: mcq
+    prompt: To whom is El Filibusterismo dedicated?
+    points: 1
+    options:
+      - { id: a, label: Ferdinand Blumentritt }
+      - { id: b, label: "The priests Gomez, Burgos and Zamora", correct: true }
+      - { id: c, label: "His mother, Teodora Alonso" }
+      - { id: d, label: The Filipino students of Madrid }
+    explanation: The dedication is to the three priests executed on Bagumbayan Field on 28 February 1872. It was later one of the grounds of accusation against Rizal.
+    citations:
+      - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 35–45", claim: dedication }
+
+  - id: lamp
+    kind: mcq
+    prompt: How does Simoun's plan at the wedding feast fail?
+    points: 1
+    options:
+      - { id: a, label: The Captain-General refuses the gift. }
+      - { id: b, label: Basilio reports him to the Civil Guard. }
+      - { id: c, label: The lamp is seized and thrown into the river., correct: true }
+      - { id: d, label: The fiesta is cancelled by Padre Irene. }
+    explanation: In chapter XXXV a figure rushes in, seizes the lamp and throws it into the river.
+    citations:
+      - { source: derbyshire-rg-1912, locator: "Ch. XXXV, l. 11833–11840", claim: lamp thrown into the river }
+
+  - id: adios-translator
+    kind: identification
+    prompt: Which revolutionary leader translated Mi último adiós into Tagalog as "Pahimakas"?
+    points: 1
+    accepted: [Andres Bonifacio, Andrés Bonifacio, Bonifacio]
+    explanation: Wikisource attributes the Tagalog "Pahimakas ni Dr. José Rizal" to Andrés Bonifacio.
+    citations:
+      - { source: wikisource-tl-pahimakas, locator: header, claim: translator }
+
+  - id: adios-stanzas
+    kind: mcq
+    prompt: How many stanzas does the Spanish text of Mi último adiós have?
+    points: 1
+    options:
+      - { id: a, label: "10" }
+      - { id: b, label: "12" }
+      - { id: c, label: "14", correct: true }
+      - { id: d, label: "28" }
+    explanation: The original has fourteen stanzas. Bonifacio's Tagalog uses twenty-eight quatrains.
+    citations:
+      - { source: nhcp-adios-record, locator: catalogue record, claim: fourteen stanzas }
+
+  - id: indolence-cause
+    kind: mcq
+    prompt: In "The Indolence of the Filipino", what does Rizal call the principal and most terrible cause of indolence?
+    points: 1
+    options:
+      - { id: a, label: The tropical climate alone }
+      - { id: b, label: An innate trait of the race }
+      - { id: c, label: The education of the native, correct: true }
+      - { id: d, label: The lack of natural resources }
+    explanation: 'He closes his list of causes with "the principal and most terrible of all: the education of the native".'
+    citations:
+      - { source: rizal-indolence-1913, locator: "l. 1130–1132", claim: education as principal cause }
+
+  - id: solidaridad
+    kind: identification
+    prompt: In which Madrid fortnightly review were both of Rizal's essays first published?
+    points: 1
+    accepted: [La Solidaridad, Solidaridad]
+    explanation: Both essays appeared serially in La Solidaridad, in 1889–1890 and 1890.
+    citations:
+      - { source: rizal-century-hence-1912, locator: "Introduction, l. 77–79", claim: published in La Solidaridad }
+      - { source: rizal-indolence-1913, locator: "Introduction, l. 102–103", claim: published in La Solidaridad }

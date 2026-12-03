@@ -1,0 +1,43 @@
+id: singapore-1896
+title: The harbour at Singapore, 1896
+setting: Aboard the Isla de Panay, September 1896
+summary: >-
+  On the way to serve as an army doctor in Cuba, Rizal's ship calls at Singapore. A fellow
+  passenger urges him to go ashore and claim British protection.
+version: 1
+disclaimer: >-
+  The choices and consequences in this scenario are hypothetical and written for reflection.
+  Only the "What actually happened" section describes history, with sources.
+context:
+  - Rizal left Manila on 3 September 1896 with a letter from Governor-General Blanco clearing him of any part in the uprising that had just broken out.
+  - At Singapore fellow travellers, among them Pedro P. Roxas, left the ship and urged him to do the same.
+start: harbour
+nodes:
+  - id: harbour
+    title: In the harbour
+    narrative:
+      - The ship lies at Singapore. You carry the Governor-General's letter clearing you, but news from Manila is alarming and your name is being used by others.
+      - A fellow passenger is going ashore for good and urges you to come.
+    reflection: null
+    terminal: false
+  - id: go-ashore
+    title: Claim British protection
+    narrative:
+      - "Hypothetical outcome: you are safe for now, but your enemies call your flight a confession. Your word that you had no part in the rising carries less weight."
+    reflection: How much should appearances matter when your safety is at stake?
+    terminal: true
+  - id: stay-aboard
+    title: Stay aboard
+    narrative:
+      - "Hypothetical outcome: you trust your letter and your clear conscience, and you continue the voyage uncertain what awaits at each port."
+    reflection: Rizal's choice depended on confidence that innocence would be recognised. What evidence did he have for that confidence?
+    terminal: true
+choices:
+  - { id: land, from: harbour, to: go-ashore, label: "Go ashore and claim protection", consequence: "Hypothetical: you step onto British soil." }
+  - { id: remain, from: harbour, to: stay-aboard, label: "Remain on the ship", consequence: "Hypothetical: you watch the shore boats leave without you." }
+actualHistory:
+  - Rizal refused to land, saying flight would be taken as a confession of guilt.
+  - An order for his arrest overtook the ship, at Port Said according to Derbyshire and at Suez according to Craig. He was held at Montjuich in Barcelona, returned to Manila as a prisoner on 3 November, tried by court-martial and executed on 30 December 1896.
+citations:
+  - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1510–1532", claim: "refusal at Singapore, arrest and return" }
+  - { source: craig-1913, locator: "Ch. X, l. 6141–6168; l. 6199", claim: "Roxas, arrest order, Montjuich, arrival 3 November" }

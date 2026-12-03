@@ -1,0 +1,31 @@
+# A visit is one documented stay at a location; a location may have several visits.
+# Event membership is declared on each event (events.yaml `visit:`).
+- { id: calamba-childhood, location: calamba, label: "Childhood", date: { start: { year: 1861 }, end: { year: 1872 }, precision: range } }
+- { id: manila-schooling, location: manila, label: "Schooling in Manila", date: { start: { year: 1872 }, end: { year: 1882 }, precision: range } }
+- { id: singapore-1882, location: singapore, label: "Voyage to Europe", date: { start: { year: 1882 }, precision: year } }
+- { id: barcelona-1882, location: barcelona, label: "Arrival in Spain", date: { start: { year: 1882 }, precision: year } }
+- { id: madrid-studies, location: madrid, label: "University studies", date: { start: { year: 1882 }, end: { year: 1885 }, precision: range } }
+- { id: paris-1885, location: paris, label: "Ophthalmology studies", date: { start: { year: 1885 }, precision: year } }
+- { id: heidelberg-1886, location: heidelberg, label: "Eye clinic studies", date: { start: { year: 1886 }, precision: approximate } }
+- { id: leipzig-1886, location: leipzig, label: "Psychology studies", date: { start: { year: 1886 }, precision: approximate } }
+- { id: berlin-1887, location: berlin, label: "Writing and printing the Noli", date: { start: { year: 1887 }, precision: year } }
+- { id: dresden-1887, location: dresden, label: "Tour with Viola", date: { start: { year: 1887 }, precision: approximate } }
+- { id: vienna-1887, location: vienna, label: "Tour with Viola", date: { start: { year: 1887 }, precision: approximate } }
+- { id: calamba-1887, location: calamba, label: "First return home", date: { start: { year: 1887 }, end: { year: 1888 }, precision: range } }
+- { id: hong-kong-1888, location: hong-kong, label: "Stop on the 1888 journey", date: { start: { year: 1888, month: 2 }, precision: month } }
+- { id: tokyo-1888, location: tokyo, label: "Stay in Japan", date: { start: { year: 1888 }, precision: year } }
+- { id: san-francisco-1888, location: san-francisco, label: "Arrival in America", date: { start: { year: 1888 }, precision: year } }
+- { id: new-york-1888, location: new-york, label: "Embarkation for England", date: { start: { year: 1888 }, precision: year } }
+- { id: london-1888, location: london, label: "Research at the British Museum", date: { start: { year: 1888 }, end: { year: 1889 }, precision: range } }
+- { id: paris-1890, location: paris, label: "Morga edition", date: { start: { year: 1890 }, precision: year } }
+- { id: brussels-1890, location: brussels, label: "Residence", date: { start: { year: 1890 }, precision: year } }
+- { id: madrid-1890, location: madrid, label: "Seeking redress", date: { start: { year: 1890, month: 8 }, precision: month } }
+- { id: ghent-1891, location: ghent, label: "Completing El Filibusterismo", date: { start: { year: 1891 }, precision: year } }
+- { id: hong-kong-1891, location: hong-kong, label: "Medical practice", date: { start: { year: 1891 }, end: { year: 1892 }, precision: range } }
+- { id: manila-1892, location: manila, label: "Return and La Liga", date: { start: { year: 1892 }, precision: year } }
+- { id: fort-santiago-1892, location: fort-santiago, label: "Arrest", date: { start: { year: 1892, month: 7 }, precision: month } }
+- { id: dapitan-1892, location: dapitan, label: "Exile", date: { start: { year: 1892 }, end: { year: 1896 }, precision: range } }
+- { id: manila-1896, location: manila, label: "Departure, return and trial", date: { start: { year: 1896 }, precision: year } }
+- { id: barcelona-1896, location: barcelona, label: "Prisoner at Montjuich", date: { start: { year: 1896 }, precision: year } }
+- { id: fort-santiago-1896, location: fort-santiago, label: "Final imprisonment", date: { start: { year: 1896, month: 11 }, end: { year: 1896, month: 12 }, precision: range } }
+- { id: bagumbayan-1896, location: bagumbayan, label: "Execution", date: { start: { year: 1896, month: 12, day: 30 }, precision: day } }

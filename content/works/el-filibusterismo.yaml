@@ -1,0 +1,42 @@
+id: el-filibusterismo
+title: El Filibusterismo
+englishTitle: The Subversive (translated by Derbyshire as The Reign of Greed)
+genre: novel
+date: { start: { year: 1891 }, precision: approximate }
+summary: >-
+  Thirteen years after the Noli, Ibarra returns disguised as the wealthy jeweller Simoun,
+  cultivating the powerful while plotting to destroy the system. His plan ends at a wedding
+  feast, when his explosive lamp is thrown into the river, and he dies on the coast in the
+  house of Padre Florentino.
+themes:
+  - Revenge and its limits as a means of liberation
+  - Corruption of colonial administration and education
+  - The responsibility of the young and the educated
+  - Sacrifice and redemption
+context:
+  - Rizal began the novel in October 1887 during his first return to the Philippines and finished it in Ghent in 1891. Derbyshire calls it "written about 1891".
+  - It is dedicated to the priests Mariano Gomez, José Burgos and Jacinto Zamora, executed on Bagumbayan Field in 1872. Derbyshire notes the dedication became one of the grounds of accusation against Rizal in 1896.
+significance: >-
+  Darker and less hopeful than the Noli, the novel reflects Rizal's disappointments in his
+  campaign for reform. Its debate between violent and peaceful change is central to discussions
+  of reform versus revolution.
+characters:
+  - { name: Simoun, role: "Jeweller and confidant of the Captain-General; Ibarra in disguise.", allegory: "Often read as the reformer turned revolutionary avenger." }
+  - { name: Basilio, role: "Sisa's son, now a medical student, who discovers Simoun's identity.", allegory: "Often read as the educated youth tempted to stand aside or join violence." }
+  - { name: Isagani, role: "Idealistic student and poet, nephew of Padre Florentino.", allegory: "Often read as idealism that acts on conscience." }
+  - { name: Padre Florentino, role: "Filipino priest who shelters the dying Simoun.", allegory: "Often read as the voice of moral judgement on Simoun's methods." }
+sectionsFile: el-filibusterismo.sections.yaml
+editions:
+  - id: fili-derbyshire-1912
+    language: en
+    title: "The Reign of Greed: A Complete English Version of El Filibusterismo"
+    translator: Charles E. Derbyshire
+    year: "1912"
+    rights: Public domain in the United States (published 1912).
+    source: derbyshire-rg-1912
+    url: https://www.gutenberg.org/ebooks/10676
+citations:
+  - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 25–55", claim: dedication and its use at the trial, excerpt: "the writing of it was one of the grounds of accusation against him when he was condemned to death in 1896" }
+  - { source: derbyshire-rg-1912, locator: "Ch. VII, XXXV, XXXIX", claim: "Simoun's identity, the lamp and the ending" }
+  - { source: craig-1913, locator: "Ch. VII, l. 4645–4660", claim: "begun October 1887, finished in Ghent" }
+  - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 879", claim: "written about 1891" }

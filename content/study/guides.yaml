@@ -1,0 +1,115 @@
+# Study guides. kind: guide | discussion | relevance | reflection.
+# Discussion prompts are open questions with no scored "correct" answer.
+# Relevance sections are present-day interpretation and are labelled as such in the UI.
+# Team reflections (kind: reflection) must be written and approved by named team members; none supplied yet.
+- id: reading-the-chronology
+  title: Reading Rizal's chronology
+  topic: Life and travels
+  work: null
+  summary: How to read the dated events on the journey map, and the turning points of each period.
+  sections:
+    - id: dates-and-precision
+      kind: guide
+      heading: Dates are only as exact as the evidence
+      body:
+        - Each event shows its date at the precision the sources support. "1887" means the year is known but not the month. "c. 1886" means the year is inferred. A range such as "1892–1896" covers a stay rather than a single day.
+        - When sources disagree, the dispatch lists the alternative account and its source. For example, Craig and Derbyshire place the 1896 arrest order at different ends of the Suez Canal.
+      citations:
+        - { source: craig-1913, locator: "Ch. X, l. 6141–6142", claim: Suez account }
+        - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1518–1521", claim: Port Said account }
+    - id: turning-points
+      kind: guide
+      heading: Turning points to remember
+      body:
+        - 1882 — Rizal leaves secretly for Europe on a passport in the name of Jose Mercado.
+        - 1887 — Noli Me Tángere is printed in Berlin, and Rizal makes his first return home.
+        - 1891 — El Filibusterismo is finished in Ghent, and Rizal moves to Hong Kong.
+        - 1892 — He returns to Manila, founds La Liga Filipina and is deported to Dapitan.
+        - 1896 — He is arrested on the way to Spain, tried by court-martial and executed on 30 December.
+      citations:
+        - { source: craig-1913, locator: "Ch. V–X", claim: chronology of turning points }
+        - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1060–1660", claim: chronology of turning points }
+
+- id: noli-study-guide
+  title: Noli Me Tángere study guide
+  topic: Novels
+  work: noli-me-tangere
+  summary: Plot, characters and questions for discussion.
+  sections:
+    - id: noli-plot
+      kind: guide
+      heading: The plot in brief
+      body:
+        - Ibarra returns from Europe to find that his father died in prison after a quarrel with Padre Dámaso. He resolves to put grievances aside and build a school.
+        - At the cornerstone ceremony an accident nearly kills him. At the dinner that follows, Dámaso insults his father's memory and Ibarra nearly kills him.
+        - Implicated in a staged uprising by forged letters, Ibarra escapes with Elías up the Pasig. Elías draws the Civil Guard away on the lake and dies on Christmas Eve. María Clara, believing Ibarra dead, enters a convent.
+      citations:
+        - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 58–150", claim: plot recapitulation }
+    - id: noli-discussion
+      kind: discussion
+      heading: For discussion
+      body:
+        - Ibarra chooses to "forego all quarrels" and work through a school. What does the novel suggest about the limits of reform led by one well-meaning individual?
+        - Rizal called the book a mirror of Philippine life. Which scenes read as satire, and which as tragedy? Why might he combine the two?
+        - Compare Elías and Ibarra. How do their backgrounds shape what each thinks change requires?
+      citations:
+        - { source: craig-1913, locator: "Ch. VII, l. 3994–4000", claim: "mirror of Philippine life" }
+
+- id: fili-study-guide
+  title: El Filibusterismo study guide
+  topic: Novels
+  work: el-filibusterismo
+  summary: Simoun's plan, its failure, and the question of means and ends.
+  sections:
+    - id: fili-plot
+      kind: guide
+      heading: The plot in brief
+      body:
+        - Ibarra returns as the jeweller Simoun, influential with the Captain-General. He plans to provoke an uprising and destroy the system that ruined him.
+        - Basilio, now a medical student, recognises him at his mother's grave. Simoun's lamp, set to explode at a wedding feast, is seized and thrown into the river.
+        - Wounded and hunted, Simoun dies in the house of Padre Florentino, who throws his treasure into the sea.
+      citations:
+        - { source: derbyshire-rg-1912, locator: "Ch. VII, XXXV, XXXIX", claim: plot points }
+    - id: fili-discussion
+      kind: discussion
+      heading: For discussion
+      body:
+        - Simoun believes the system must get worse before it can be destroyed. What does Padre Florentino's response at the end suggest about that belief?
+        - The novel is dedicated to the three priests executed in 1872. How does that dedication frame the story you read?
+        - Isagani acts on conscience and Basilio hesitates. What would you have done, and why?
+      citations:
+        - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 25–55", claim: dedication }
+
+- id: reform-and-nation
+  title: Nationalism, reform and revolution
+  topic: Civic themes
+  work: null
+  summary: Rizal's own words on reform, education and the 1896 uprising, with open questions.
+  sections:
+    - id: reform-primary
+      kind: guide
+      heading: In Rizal's words
+      body:
+        - In 1889–1890 Rizal wrote that "it is better to keep pace with the desires of a people than to give way before them".
+        - In his December 1896 address from Fort Santiago he wrote that he placed "as a prior condition the education of the people" before liberties, and he condemned the uprising.
+        - The Spanish judge-advocate read the same address as objecting only to timing, "the question is of opportuneness, not of principles nor of aims".
+      citations:
+        - { source: rizal-century-hence-1912, locator: "Essay conclusion, l. 1404–1410", claim: keep pace with a people's desires }
+        - { source: rizal-century-hence-1912, locator: "Rizal's Farewell Address, l. 1460–1490", claim: education first; condemnation; official reading }
+    - id: reform-discussion
+      kind: discussion
+      heading: For discussion
+      body:
+        - Was Rizal a reformist, a revolutionary, or both at different times? Use at least two dated sources from this site in your answer.
+        - The judge-advocate and Rizal read the same address differently. What does that tell you about reading political documents written under pressure?
+        - What does civic identity mean in La Liga Filipina's aims, and how is it different from loyalty to a government?
+      citations:
+        - { source: craig-1913, locator: "Ch. IX, l. 5228–5250", claim: aims of La Liga Filipina }
+    - id: relevance-education
+      kind: relevance
+      heading: "Present-day interpretation: education as civic power"
+      body:
+        - "This section is interpretation, not historical fact. Rizal's repeated claim that education must come first can be read against today's debates on access to schooling and civic education."
+        - "Ask whether his argument from the 1890s, that a people unprepared for liberty may lose it, holds up in a modern democracy. Support your view with present-day evidence, and keep your claims separate from what Rizal himself wrote."
+      citations:
+        - { source: rizal-century-hence-1912, locator: "Rizal's Farewell Address, l. 1470–1478", claim: education as a prior condition }

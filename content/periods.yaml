@@ -1,0 +1,43 @@
+# Periods are descriptive groupings; events may belong to more than one.
+- id: early-life
+  title: Early life
+  description: Childhood in Calamba, Laguna.
+  order: 1
+  startYear: 1861
+  endYear: 1871
+- id: philippine-education
+  title: Education in Manila
+  description: The Ateneo Municipal and the University of Santo Tomas.
+  order: 2
+  startYear: 1872
+  endYear: 1882
+- id: studies-abroad
+  title: Studies abroad
+  description: Medicine and letters in Madrid; ophthalmology in Paris and Germany.
+  order: 3
+  startYear: 1882
+  endYear: 1887
+- id: reform-writing
+  title: Writing and reform
+  description: Noli Me Tángere, travels, essays for La Solidaridad, and El Filibusterismo.
+  order: 4
+  startYear: 1887
+  endYear: 1891
+- id: return-and-liga
+  title: Return and La Liga
+  description: Hong Kong practice, return to Manila, and the founding of La Liga Filipina.
+  order: 5
+  startYear: 1891
+  endYear: 1892
+- id: dapitan-exile
+  title: Dapitan exile
+  description: Deportation to Dapitan, Mindanao; school, medicine and community projects.
+  order: 6
+  startYear: 1892
+  endYear: 1896
+- id: trial-martyrdom
+  title: Trial and martyrdom
+  description: The 1896 voyage, arrest, court-martial and execution at Bagumbayan.
+  order: 7
+  startYear: 1896
+  endYear: 1896

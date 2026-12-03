@@ -1,0 +1,397 @@
+@import 'tailwindcss';
+
+/* Design tokens (PLAN.md Section 6). Contrast ratios are documented there. */
+@theme {
+  --color-paper: #f2ede2;
+  --color-parchment: #eae2d2;
+  --color-surface: #f5efe4;
+  --color-burgundy: #762930;
+  --color-burgundy-dark: #591c24;
+  --color-ink: #27231e;
+  --color-muted: #65584a;
+  --color-sepia: #8b795e;
+  --color-border: #aa9a82;
+  --color-border-light: #d5c7b3;
+  --color-map-land: #e0d0b4;
+  --color-map-water: #eee4cf;
+  --color-control-border: #89765f;
+
+  --font-display: 'Playfair Display Variable', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    scrollbar-gutter: stable;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-serif);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  a {
+    color: var(--color-burgundy);
+    text-underline-offset: 0.18em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover {
+    color: var(--color-burgundy-dark);
+    text-decoration-thickness: 2px;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-burgundy);
+    outline-offset: 2px;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  ::selection {
+    background: #e6cfc8;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 16px;
+  }
+  @media (min-width: 768px) {
+    .wrap {
+      padding-inline: 24px;
+    }
+  }
+  @media (min-width: 1024px) {
+    .wrap {
+      padding-inline: 40px;
+    }
+  }
+  @media (min-width: 1280px) {
+    .wrap {
+      padding-inline: 54px;
+    }
+  }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-burgundy);
+  }
+  .meta {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .rule-double {
+    border-top: 3px double var(--color-ink);
+  }
+  .rule {
+    border-top: 1px solid var(--color-border);
+  }
+  .measure {
+    max-width: 68ch;
+  }
+
+  /* Controls: rectangular, 44px target, visible pressed/disabled states without colour alone. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--color-control-border);
+    background: transparent;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 0;
+    transition:
+      background-color 150ms var(--ease-editorial),
+      color 150ms var(--ease-editorial),
+      border-color 150ms var(--ease-editorial);
+    white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) {
+    border-color: var(--color-burgundy);
+    color: var(--color-burgundy);
+  }
+  .btn[aria-pressed='true'],
+  .btn-primary {
+    background: var(--color-burgundy);
+    border-color: var(--color-burgundy);
+    color: var(--color-surface);
+  }
+  .btn[aria-pressed='true']:hover:not(:disabled),
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-burgundy-dark);
+    border-color: var(--color-burgundy-dark);
+    color: var(--color-surface);
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    border-style: dashed;
+    color: var(--color-muted);
+  }
+  .btn-quiet {
+    border-color: transparent;
+  }
+  .btn-sm {
+    min-height: 36px;
+    min-width: 36px;
+    padding: 0.35rem 0.6rem;
+  }
+  @media (pointer: coarse) {
+    .btn-sm {
+      min-height: 44px;
+      min-width: 44px;
+    }
+  }
+
+  .field {
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--color-control-border);
+    background: var(--color-surface);
+    border-radius: 0;
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+  }
+  .field::placeholder {
+    color: var(--color-muted);
+  }
+
+  .panel {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+  }
+  .frame {
+    background: var(--color-parchment);
+    border: 1px solid #484136;
+  }
+
+  .chip {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.15rem 0.45rem;
+    border: 1px solid var(--color-control-border);
+    color: var(--color-muted);
+    background: var(--color-surface);
+  }
+  .chip-warn {
+    border-color: var(--color-burgundy);
+    color: var(--color-burgundy);
+  }
+
+  .prose-rizal p {
+    margin: 0 0 1em;
+  }
+  .prose-rizal p:last-child {
+    margin-bottom: 0;
+  }
+
+  .scroll-x {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, #e4dac7 0%, #ece4d4 50%, #e4dac7 100%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.6s ease-in-out infinite;
+  }
+  @keyframes skeleton-shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  .sr-only-focusable:not(:focus):not(:focus-within) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  dialog.reader {
+    width: min(760px, calc(100vw - 32px));
+    max-height: calc(100dvh - 48px);
+    padding: 0;
+    border: 1px solid #484136;
+    background: var(--color-surface);
+    color: var(--color-ink);
+  }
+  dialog.reader::backdrop {
+    background: rgb(39 35 30 / 0.55);
+  }
+}
+
+/* MapLibre: keep its CSS but match the editorial frame. */
+.maplibregl-map {
+  font-family: var(--font-sans);
+}
+.maplibregl-canvas:focus-visible {
+  outline: 3px solid var(--color-burgundy);
+  outline-offset: -3px;
+}
+.maplibregl-cooperative-gesture-screen {
+  font-family: var(--font-sans);
+  background: rgb(39 35 30 / 0.7) !important;
+}
+
+.atlas-marker {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.atlas-marker .pin {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-burgundy);
+  border: 2px solid var(--color-surface);
+  box-shadow: 0 0 0 1px var(--color-burgundy-dark);
+  transition: transform 150ms var(--ease-editorial);
+}
+.atlas-marker:hover .pin,
+.atlas-marker:focus-visible .pin {
+  transform: scale(1.25);
+}
+.atlas-marker[aria-pressed='true'] .pin {
+  width: 16px;
+  height: 16px;
+  box-shadow:
+    0 0 0 2px var(--color-surface),
+    0 0 0 5px var(--color-burgundy);
+}
+.atlas-marker .label {
+  position: absolute;
+  left: 26px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 1px 5px;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--color-ink);
+  background: rgb(245 239 228 / 0.92);
+  border: 1px solid var(--color-border);
+  pointer-events: none;
+}
+.atlas-marker .label:empty,
+.atlas-cluster .label:empty {
+  display: none;
+}
+.atlas-marker[aria-pressed='true'] .label {
+  color: var(--color-surface);
+  background: var(--color-burgundy);
+  border-color: var(--color-burgundy);
+}
+.atlas-cluster {
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 6px;
+  border-radius: 17px;
+  border: 2px solid var(--color-surface);
+  background: var(--color-burgundy-dark);
+  color: var(--color-surface);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 0 0 1px var(--color-burgundy-dark);
+  cursor: pointer;
+}
+.atlas-cluster[data-selected='true'] {
+  position: relative;
+  box-shadow:
+    0 0 0 2px var(--color-surface),
+    0 0 0 5px var(--color-burgundy);
+}
+.atlas-cluster .label {
+  position: absolute;
+  left: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 1px 5px;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-surface);
+  background: var(--color-burgundy);
+  pointer-events: none;
+}
+.atlas-cluster:focus-visible,
+.atlas-marker:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}

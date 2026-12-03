@@ -1,0 +1,214 @@
+# Journey segments between events. Geometry classes (PLAN.md Section 4):
+#   documented-path  solid line; path itself is evidenced (none yet)
+#   illustrative     dashed; documented stop sequence, connecting geometry drawn illustratively
+#   endpoints-only   dashed; journey between the two events is documented, intermediate path unknown
+# `via` lists [lng, lat] waypoints. Sea waypoints only steer the illustrative line around land;
+# they are NOT claimed stops unless named in `note`. Unverified journeys are not published.
+- id: calamba-to-manila-1872
+  from: birth-in-calamba
+  to: studies-begin-in-manila
+  class: endpoints-only
+  note: Rizal came to Manila for school; the route is not described in the cited sources.
+  sources: [craig-1913]
+
+- id: manila-to-singapore-1882
+  from: departure-for-europe-1882
+  to: singapore-1882
+  class: illustrative
+  method: Steamer Salvadora
+  note: Five-day voyage to Singapore (Craig). Sea path drawn illustratively.
+  via: [[116.5, 10.0], [107.0, 3.0]]
+  sources: [craig-1913]
+
+- id: singapore-to-barcelona-1882
+  from: singapore-1882
+  to: arrival-barcelona-1882
+  class: illustrative
+  method: French mail steamer to Marseilles, then rail across the Pyrenees
+  note: Craig documents the Suez Canal (in Rizal's sketches) and landing at Marseilles. The sea path between them is illustrative.
+  via: [[97.0, 5.5], [80.5, 5.2], [52.0, 12.5], [43.4, 12.6], [38.0, 21.0], [32.55, 29.95], [32.3, 31.3], [22.0, 34.8], [11.5, 37.6], [5.37, 43.29]]
+  sources: [craig-1913]
+
+- id: barcelona-to-madrid-1882
+  from: arrival-barcelona-1882
+  to: madrid-licentiates-1885
+  class: endpoints-only
+  note: Rizal moved from Barcelona to study in Madrid; the date and route of the move are not given.
+  sources: [craig-1913]
+
+- id: madrid-to-paris-1885
+  from: madrid-licentiates-1885
+  to: paris-ophthalmology-1885
+  class: endpoints-only
+  note: In the autumn of 1885 Rizal was in Paris; route not described.
+  sources: [craig-1913]
+
+- id: paris-to-heidelberg-1886
+  from: paris-ophthalmology-1885
+  to: heidelberg-1886
+  class: endpoints-only
+  note: '"Rizal next went to Germany" (Craig).'
+  sources: [craig-1913]
+
+- id: heidelberg-to-leipzig
+  from: heidelberg-1886
+  to: leipzig-1886
+  class: endpoints-only
+  note: '"From Heidelberg he went to Leipzig" (Craig).'
+  sources: [craig-1913]
+
+- id: leipzig-to-berlin
+  from: leipzig-1886
+  to: noli-printed-berlin-1887
+  class: endpoints-only
+  note: '"A little later Rizal went to Berlin" (Craig).'
+  sources: [craig-1913]
+
+- id: berlin-to-dresden-1887
+  from: noli-printed-berlin-1887
+  to: dresden-1887
+  class: endpoints-only
+  note: A tour of historic places in Germany preceded Dresden; stops not listed.
+  sources: [craig-1913]
+
+- id: dresden-to-vienna-1887
+  from: dresden-1887
+  to: vienna-1887
+  class: endpoints-only
+  note: Between Dresden and Vienna, Rizal visited Blumentritt "in Austrian territory"; that stop has no position in the cited source, so no line is drawn through it.
+  sources: [craig-1913]
+
+- id: europe-to-calamba-1887
+  from: vienna-1887
+  to: return-home-1887
+  class: endpoints-only
+  note: Rizal returned to the Philippines in 1887; the return voyage is not described in the cited sources.
+  sources: [craig-1913]
+
+- id: philippines-to-hong-kong-1888
+  from: return-home-1887
+  to: hong-kong-1888
+  class: endpoints-only
+  note: '"He sailed for Hongkong in February of 1888" (Craig).'
+  sources: [craig-1913]
+
+- id: hong-kong-to-japan-1888
+  from: hong-kong-1888
+  to: japan-1888
+  class: illustrative
+  method: Steamer
+  note: Journey continued "with little delay" to Japan; sea path illustrative.
+  via: [[122.5, 25.5], [131.0, 31.0]]
+  sources: [craig-1913]
+
+- id: yokohama-to-san-francisco-1888
+  from: japan-1888
+  to: san-francisco-1888
+  class: illustrative
+  method: Steamer from Yokohama
+  note: Sailed from Yokohama for San Francisco (Craig). Trans-Pacific path illustrative; crosses the 180th meridian.
+  via: [[139.64, 35.44], [180.0, 40.0]]
+  sources: [craig-1913]
+
+- id: across-america-1888
+  from: san-francisco-1888
+  to: crossing-america-1888
+  class: illustrative
+  method: Rail
+  note: Documented sequence of stops — Rocky Mountains, Chicago, Niagara Falls, Albany, New York (Craig). Track geometry illustrative.
+  via: [[-105.5, 40.0], [-87.63, 41.88], [-79.04, 43.09], [-73.75, 42.65]]
+  sources: [craig-1913]
+
+- id: new-york-to-england-1888
+  from: crossing-america-1888
+  to: london-morga-1888
+  class: illustrative
+  method: Steamer City of Rome
+  note: Atlantic crossing to England (Craig); port of arrival not named, path illustrative.
+  via: [[-50.0, 45.0], [-20.0, 50.0]]
+  sources: [craig-1913]
+
+- id: london-to-paris-1889
+  from: london-morga-1888
+  to: morga-paris-1890
+  class: endpoints-only
+  note: '"Rizal now went to Paris" (Craig).'
+  sources: [craig-1913]
+
+- id: paris-to-brussels-1890
+  from: morga-paris-1890
+  to: brussels-1890
+  class: endpoints-only
+  note: Rizal was living in Brussels by May 1890.
+  sources: [craig-1913]
+
+- id: brussels-to-madrid-1890
+  from: brussels-1890
+  to: madrid-redress-1890
+  class: endpoints-only
+  note: '"Early in August of 1890 Rizal went to Madrid" (Craig).'
+  sources: [craig-1913]
+
+- id: madrid-to-ghent-1891
+  from: madrid-redress-1890
+  to: ghent-filibusterismo-1891
+  class: endpoints-only
+  note: Craig mentions Biarritz, Paris and Brussels early in 1891 before Ghent; those stops are not drawn.
+  sources: [craig-1913]
+
+- id: ghent-to-hong-kong-1891
+  from: ghent-filibusterismo-1891
+  to: hong-kong-practice-1891
+  class: endpoints-only
+  note: Arrived in Hong Kong in the autumn of 1891; voyage not described.
+  sources: [craig-1913, derbyshire-sc-1912]
+
+- id: hong-kong-to-manila-1892
+  from: hong-kong-practice-1891
+  to: return-and-liga-1892
+  class: illustrative
+  method: Steamer
+  note: Return to Manila with his sister (Craig); sea path illustrative.
+  via: [[118.0, 18.0]]
+  sources: [craig-1913, derbyshire-sc-1912]
+
+- id: deportation-to-dapitan-1892
+  from: arrest-and-deportation-1892
+  to: dapitan-exile-years
+  class: endpoints-only
+  note: Deported to Dapitan without trial; the vessel and route are not named in the cited sources.
+  sources: [derbyshire-sc-1912]
+
+- id: dapitan-to-manila-1896
+  from: dapitan-exile-years
+  to: volunteer-for-cuba-1896
+  class: illustrative
+  method: Steamer
+  note: Documented stops at Dumaguete, Cebu and Iloilo (Craig); sea path illustrative.
+  via: [[123.31, 9.31], [123.89, 10.31], [122.56, 10.72], [121.5, 12.5]]
+  sources: [craig-1913]
+
+- id: manila-to-barcelona-1896
+  from: sails-for-spain-1896
+  to: montjuich-1896
+  class: illustrative
+  method: Steamer Isla de Panay
+  note: Documented stop at Singapore. The arrest order reached the ship at Port Said (Derbyshire) or Suez (Craig). Sea path illustrative.
+  via: [[116.5, 10.0], [103.85, 1.29], [97.0, 5.5], [80.5, 5.2], [52.0, 12.5], [43.4, 12.6], [38.0, 21.0], [32.55, 29.95], [32.3, 31.3], [22.0, 34.8], [11.5, 37.6]]
+  sources: [craig-1913, derbyshire-sc-1912]
+
+- id: barcelona-to-manila-1896
+  from: montjuich-1896
+  to: prisoner-in-manila-1896
+  class: illustrative
+  method: Transport Colon (Derbyshire)
+  note: Returned as a prisoner; friends attempted a writ at Singapore. Sea path illustrative.
+  via: [[11.5, 37.6], [22.0, 34.8], [32.3, 31.3], [32.55, 29.95], [38.0, 21.0], [43.4, 12.6], [52.0, 12.5], [80.5, 5.2], [97.0, 5.5], [103.85, 1.29], [116.5, 10.0]]
+  sources: [craig-1913, derbyshire-sc-1912]
+
+- id: fort-to-bagumbayan-1896
+  from: mi-ultimo-adios-written
+  to: execution-bagumbayan
+  class: endpoints-only
+  note: The journey from Fort Santiago to Bagumbayan Field on the morning of the execution (Craig).
+  sources: [craig-1913]

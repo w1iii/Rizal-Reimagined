@@ -1,0 +1,156 @@
+# Every citation in content/ must reference one of these ids.
+# Gutenberg texts were read from the official PGLAF mirror (gutenberg.pglaf.org) on 2026-12-03
+# because www.gutenberg.org was down for maintenance; canonical catalogue URLs are given.
+- id: craig-1913
+  type: secondary
+  title: "Lineage, Life and Labors of José Rizal, Philippine Patriot"
+  author: Austin Craig
+  publisher: Philippine Education Company, Manila
+  year: "1913"
+  url: https://www.gutenberg.org/ebooks/6867
+  accessed: 2026-12-03
+  rights: Public domain in the United States (published 1913). Project Gutenberg eBook #6867.
+  notes: Biography drawing on Rizal's letters, diaries and the Spanish government's file. Locators are chapter numbers and Gutenberg plain-text line numbers.
+
+- id: derbyshire-sc-1912
+  type: secondary
+  title: "The Social Cancer: A Complete English Version of Noli Me Tangere (Translator's Introduction)"
+  author: José Rizal; translated by Charles E. Derbyshire
+  publisher: Philippine Education Company, Manila
+  year: "1912"
+  url: https://www.gutenberg.org/ebooks/6737
+  accessed: 2026-12-03
+  rights: Public domain in the United States (published 1912). Project Gutenberg eBook #6737.
+  notes: Translator's Introduction contains a biographical account of Rizal. The novel text is a primary source for chapter titles.
+
+- id: derbyshire-rg-1912
+  type: primary
+  title: "The Reign of Greed: A Complete English Version of El Filibusterismo"
+  author: José Rizal; translated by Charles E. Derbyshire
+  publisher: Philippine Education Company, Manila
+  year: "1912"
+  url: https://www.gutenberg.org/ebooks/10676
+  accessed: 2026-12-03
+  rights: Public domain in the United States (published 1912). Project Gutenberg eBook #10676.
+  notes: Includes Rizal's dedication to Gomez, Burgos and Zamora and a translator's recapitulation of Noli Me Tangere.
+
+- id: rizal-century-hence-1912
+  type: primary
+  title: "The Philippines A Century Hence"
+  author: José Rizal; translated by Charles E. Derbyshire; edited by Austin Craig
+  publisher: Philippine Education Company, Manila
+  year: "1912"
+  url: https://www.gutenberg.org/ebooks/35899
+  accessed: 2026-12-03
+  rights: Public domain in the United States (published 1912). Project Gutenberg eBook #35899.
+  notes: Also prints Rizal's "Address to Some Filipinos" (Fort Santiago, 15 December 1896) and "Additions to my Defence".
+
+- id: rizal-indolence-1913
+  type: primary
+  title: "The Indolence of the Filipino"
+  author: José Rizal; translated by Charles E. Derbyshire
+  publisher: Philippine Education Company, Manila
+  year: "1913"
+  url: https://www.gutenberg.org/ebooks/6885
+  accessed: 2026-12-03
+  rights: Public domain in the United States. Project Gutenberg eBook #6885.
+  notes: Introduction records serial publication in La Solidaridad, 15 July–15 September 1890.
+
+- id: wikisource-es-adios
+  type: primary
+  title: "Mi último adiós (Spanish text)"
+  author: José Rizal
+  publisher: Wikisource (es)
+  year: "1896"
+  url: https://es.wikisource.org/wiki/Mi_%C3%BAltimo_adi%C3%B3s
+  accessed: 2026-12-03
+  rights: Public domain (author died 1896).
+  notes: Transcription keeps period orthography. Wikisource header dates it Bagumbayan, 30 December 1896.
+
+- id: wikisource-tl-pahimakas
+  type: primary
+  title: "Pahimakas ni Dr. José Rizal (Tagalog translation by Andrés Bonifacio)"
+  author: José Rizal; translated by Andrés Bonifacio
+  publisher: Wikisource (tl)
+  year: "1905"
+  url: https://tl.wikisource.org/wiki/Pahimakas_ni_Dr._Jos%C3%A9_Rizal
+  accessed: 2026-12-03
+  rights: Public domain (original and translation; Wikisource PD-old licence template).
+  notes: Wikisource gives 1905 as the edition year. Bonifacio's translation renders the fourteen Spanish stanzas as quatrains.
+
+- id: nhcp-marker
+  type: institutional
+  title: "José Rizal (1861–1896) historical marker record"
+  author: National Historical Commission of the Philippines
+  publisher: NHCP National Memory Project
+  year: null
+  url: https://memory.nhcp.gov.ph/historical-sites/jose-rizal-1861-1896-11/
+  accessed: 2026-12-03
+  rights: Cited for facts only; no text or images reused.
+  notes: Marker text states birth on 19 June 1861 and execution on 30 December 1896. The marker stands in Brampton, Canada; its location is not evidence of a Rizal visit.
+
+- id: nhcp-adios-record
+  type: institutional
+  title: "Mi Ultimo Adios (Original Copy) catalogue record"
+  author: National Historical Commission of the Philippines
+  publisher: NHCP National Memory Project
+  year: null
+  url: https://memory.nhcp.gov.ph/collection-view/?id=71607
+  accessed: 2026-12-03
+  rights: Cited for facts only; no images reused.
+  notes: Describes the poem as written before his execution, in fourteen stanzas, dated 1896.
+
+- id: natural-earth
+  type: dataset
+  title: "Natural Earth vector data (ne_50m_land, ne_50m_lakes, ne_10m_land)"
+  author: Natural Earth
+  publisher: naturalearthdata.com
+  year: "5.2.0-pre"
+  url: https://www.naturalearthdata.com/about/terms-of-use/
+  accessed: 2026-12-03
+  rights: Public domain. Courtesy credit "Made with Natural Earth."
+  notes: Modern generalized coastlines, not nineteenth-century boundaries.
+
+- id: maplibre
+  type: software
+  title: "MapLibre GL JS 6.20.0"
+  author: MapLibre contributors
+  publisher: MapLibre
+  year: "2026"
+  url: https://maplibre.org/
+  accessed: 2026-12-03
+  rights: BSD 3-Clause licence.
+  notes: null
+
+- id: font-playfair
+  type: font
+  title: "Playfair Display (variable)"
+  author: Claus Eggers Sørensen
+  publisher: Fontsource
+  year: null
+  url: https://fontsource.org/fonts/playfair-display
+  accessed: 2026-12-03
+  rights: SIL Open Font License 1.1.
+  notes: Self-hosted via @fontsource-variable/playfair-display.
+
+- id: font-source-serif
+  type: font
+  title: "Source Serif 4 (variable)"
+  author: Adobe (Frank Grießhammer)
+  publisher: Fontsource
+  year: null
+  url: https://fontsource.org/fonts/source-serif-4
+  accessed: 2026-12-03
+  rights: SIL Open Font License 1.1.
+  notes: Self-hosted via @fontsource-variable/source-serif-4.
+
+- id: font-inter
+  type: font
+  title: "Inter (variable)"
+  author: Rasmus Andersson
+  publisher: Fontsource
+  year: null
+  url: https://fontsource.org/fonts/inter
+  accessed: 2026-12-03
+  rights: SIL Open Font License 1.1.
+  notes: Self-hosted via @fontsource-variable/inter.

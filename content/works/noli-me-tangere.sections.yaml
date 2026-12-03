@@ -1,0 +1,66 @@
+# Chapter titles from Derbyshire, The Social Cancer (1912), Contents (Gutenberg #6737, l. 1801-1877).
+# Derbyshire prints chapter XV as "IV" in the contents; corrected here. Summaries are null until written and reviewed.
+- { number: 1, title: "A Social Gathering", summary: "Capitan Tiago gives a dinner at the end of October; the talk of Binondo and the Walled City introduces the society of the novel.", locator: "Ch. I, l. 1916" }
+- { number: 2, title: "Crisostomo Ibarra", summary: null }
+- { number: 3, title: "The Dinner", summary: null }
+- { number: 4, title: "Heretic and Filibuster", summary: null }
+- { number: 5, title: "A Star in a Dark Night", summary: null }
+- { number: 6, title: "Capitan Tiago", summary: null }
+- { number: 7, title: "An Idyl on an Azotea", summary: null }
+- { number: 8, title: "Recollections", summary: null }
+- { number: 9, title: "Local Affairs", summary: null }
+- { number: 10, title: "The Town", summary: null }
+- { number: 11, title: "The Rulers", summary: null }
+- { number: 12, title: "All Saints", summary: null }
+- { number: 13, title: "Signs of Storm", summary: null }
+- { number: 14, title: "Tasio: Lunatic or Sage", summary: null }
+- { number: 15, title: "The Sacristans", summary: null }
+- { number: 16, title: "Sisa", summary: null }
+- { number: 17, title: "Basilio", summary: null }
+- { number: 18, title: "Souls In Torment", summary: null }
+- { number: 19, title: "A Schoolmaster's Difficulties", summary: null }
+- { number: 20, title: "The Meeting in the Town Hall", summary: null }
+- { number: 21, title: "The Story of a Mother", summary: null }
+- { number: 22, title: "Lights and Shadows", summary: null }
+- { number: 23, title: "Fishing", summary: null }
+- { number: 24, title: "In the Wood", summary: null }
+- { number: 25, title: "In the House of the Sage", summary: null }
+- { number: 26, title: "The Eve of the Fiesta", summary: null }
+- { number: 27, title: "In the Twilight", summary: null }
+- { number: 28, title: "Correspondence", summary: null }
+- { number: 29, title: "The Morning", summary: null }
+- { number: 30, title: "In the Church", summary: null }
+- { number: 31, title: "The Sermon", summary: null }
+- { number: 32, title: "The Derrick", summary: "An elaborate derrick is raised above the trench to lower the cornerstone of Ibarra's school; the translator's recap notes the suspicious accident aimed at Ibarra's life during the ceremony.", locator: "Ch. XXXII, l. 10318; Reign of Greed, Translator's Introduction" }
+- { number: 33, title: "Free Thought", summary: null }
+- { number: 34, title: "The Dinner", summary: "At the dinner after the ceremony, Padre Damaso insults the memory of Ibarra's father and the young man nearly kills him.", locator: "Ch. XXXIV, l. 10864; Reign of Greed, Translator's Introduction" }
+- { number: 35, title: "Comments", summary: null }
+- { number: 36, title: "The First Cloud", summary: null }
+- { number: 37, title: "His Excellency", summary: null }
+- { number: 38, title: "The Procession", summary: null }
+- { number: 39, title: "Dona Consolacion", summary: null }
+- { number: 40, title: "Right and Might", summary: null }
+- { number: 41, title: "Two Visits", summary: null }
+- { number: 42, title: "The Espadanas", summary: null }
+- { number: 43, title: "Plans", summary: null }
+- { number: 44, title: "An Examination of Conscience", summary: null }
+- { number: 45, title: "The Hunted", summary: null }
+- { number: 46, title: "The Cockpit", summary: null }
+- { number: 47, title: "The Two Senoras", summary: null }
+- { number: 48, title: "The Enigma", summary: null }
+- { number: 49, title: "The Voice of the Hunted", summary: null }
+- { number: 50, title: "Elias's Story", summary: null }
+- { number: 51, title: "Exchanges", summary: null }
+- { number: 52, title: "The Cards of the Dead and the Shadows", summary: null }
+- { number: 53, title: "Il Buon Di Si Conosce Da Mattina", summary: null }
+- { number: 54, title: "Revelations", summary: null }
+- { number: 55, title: "The Catastrophe", summary: null }
+- { number: 56, title: "Rumors and Belief", summary: null }
+- { number: 57, title: "Vae Victis!", summary: null }
+- { number: 58, title: "The Accursed", summary: null }
+- { number: 59, title: "Patriotism and Private Interests", summary: null }
+- { number: 60, title: "Maria Clara Weds", summary: null }
+- { number: 61, title: "The Chase on the Lake", summary: "Elias hides Ibarra in a banka and takes him up the Pasig toward the lake; pursued by the Civil Guard, Elias leaps into the water to draw them away.", locator: "Ch. LXI, l. 18395; Reign of Greed, Translator's Introduction" }
+- { number: 62, title: "Padre Damaso Explains", summary: null }
+- { number: 63, title: "Christmas Eve", summary: "On Christmas Eve Basilio, Sisa's son, is found in the mountains; at the Ibarra tomb the dying Elias asks him to build the funeral pyre.", locator: "Ch. LXIII, l. 18836; Reign of Greed, Translator's Introduction" }
+- { number: 64, label: "Epilogue", title: "Epilogue", summary: "Maria Clara, believing Ibarra dead, begs Padre Damaso to let her enter the nunnery of St. Clara, where Padre Salvi is soon assigned.", locator: "Reign of Greed, Translator's Introduction" }

@@ -1,0 +1,7 @@
+# Content release metadata. One current release; seeds and snapshots are generated from it.
+version: 2026-12-03-draft-1
+status: draft # draft until the project owner reviews every record and sets status: reviewed
+schemaVersion: 1
+notes: >-
+  First researched content set. Records are "sourced" (cited against fetched public-domain
+  texts) and await editorial review. Coordinates are approximate city centres unless marked "site".

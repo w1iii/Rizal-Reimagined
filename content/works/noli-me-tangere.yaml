@@ -1,0 +1,43 @@
+id: noli-me-tangere
+title: Noli Me Tángere
+englishTitle: Touch Me Not (translated by Derbyshire as The Social Cancer)
+genre: novel
+date: { start: { year: 1887 }, precision: year }
+summary: >-
+  Juan Crisóstomo Ibarra returns from seven years in Europe to find that his father has died in
+  prison after a quarrel with the friar Padre Dámaso. His plan to found a school, and his
+  engagement to María Clara, collide with clerical and colonial power until he is ruined and
+  hunted.
+themes:
+  - Abuse of power by the friar orders and the Civil Guard
+  - Education as the path to reform
+  - Colonial society's types, satirised from life
+  - Personal loyalty against public injustice
+context:
+  - Rizal wrote part of the novel in Paris and the latter half in Berlin, where it was printed in 1887 in a limited edition paid for with Maximo Viola's help. Copies were sent to Hong Kong and smuggled into the Philippines.
+  - Asked whether characters were drawn from life, Rizal answered that the book was a mirror of Philippine life, with types that unquestionably existed in the country.
+significance: >-
+  The novel exposed conditions under friar rule to readers in Spain and the Philippines and made
+  Rizal a marked man. Derbyshire's 1912 translation, The Social Cancer, brought it to English
+  readers.
+characters:
+  - { name: Juan Crisóstomo Ibarra, role: "Young landowner educated in Europe who returns to reform his town.", allegory: "Often read as the educated reformer who trusts in peaceful change." }
+  - { name: María Clara, role: "Ibarra's fiancée, the supposed daughter of Capitan Tiago.", allegory: "Often read as an emblem of the Filipina shaped by convent education and colonial society." }
+  - { name: Padre Dámaso, role: "Franciscan friar and former curate who persecuted Ibarra's father.", allegory: "Often read as a satire of friar power over civil life." }
+  - { name: Elías, role: "Boatman and fugitive who saves Ibarra and dies for him.", allegory: "Often read as the voice of the oppressed who sees reform from below." }
+  - { name: Sisa, role: "Mother driven to madness by the loss of her sons, Basilio and Crispín.", allegory: "Often read as a figure of the suffering of the poor under abuse." }
+  - { name: Capitan Tiago, role: "Wealthy Manila host, 'a typical Filipino cacique' in Derbyshire's words.", allegory: "Read by Derbyshire as the cacique type fostered by the friar regime." }
+sectionsFile: noli-me-tangere.sections.yaml
+editions:
+  - id: noli-derbyshire-1912
+    language: en
+    title: "The Social Cancer: A Complete English Version of Noli Me Tangere"
+    translator: Charles E. Derbyshire
+    year: "1912"
+    rights: Public domain in the United States (published 1912).
+    source: derbyshire-sc-1912
+    url: https://www.gutenberg.org/ebooks/6737
+citations:
+  - { source: derbyshire-rg-1912, locator: "Translator's Introduction, l. 58–150", claim: plot recapitulation and character roles, excerpt: "Juan Crisostomo Ibarra is a young Filipino, who, after studying for seven years in Europe, returns to his native land" }
+  - { source: derbyshire-sc-1912, locator: "Translator's Introduction, l. 1060–1066", claim: "printed in Berlin, 1887; smuggled via Hong Kong" }
+  - { source: craig-1913, locator: "Ch. VI, l. 3747–3895; Ch. VII, l. 3994–4000", claim: "writing in Paris and Berlin, Viola's loan, \"mirror of Philippine life\"" }

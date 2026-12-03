@@ -1,0 +1,31 @@
+{
+  "name": "@rizal/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --conditions=source --env-file-if-exists=../../.env src/server.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "migrate": "node --env-file-if-exists=../../.env ../../node_modules/node-pg-migrate/bin/node-pg-migrate.js up -m ../../db/migrations --migration-file-language sql --migrations-table pgmigrations",
+    "seed": "tsx --conditions=source --env-file-if-exists=../../.env scripts/seed.ts",
+    "reset": "tsx --conditions=source --env-file-if-exists=../../.env scripts/reset.ts",
+    "content:validate": "tsx --conditions=source scripts/validate-content.ts",
+    "snapshot:build": "tsx --conditions=source --env-file-if-exists=../../.env scripts/build-snapshot.ts",
+    "snapshot:validate": "tsx --conditions=source scripts/validate-snapshot.ts",
+    "test": "vitest run --project unit --project api",
+    "test:db": "vitest run --project api"
+  },
+  "dependencies": {
+    "@rizal/contracts": "^0.1.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "yaml": "^2.9.1"
+  }
+}
