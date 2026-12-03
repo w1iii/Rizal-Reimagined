@@ -118,7 +118,7 @@ export const AtlasMap = forwardRef<AtlasHandle, Props>(function AtlasMap(
         if (isCluster) {
           const count = Number(props.point_count);
           el.className = 'atlas-cluster';
-          el.innerHTML = `<span aria-hidden="true">${count}</span><span class="label" aria-hidden="true"></span>`;
+          el.innerHTML = `<span>${count}</span><span class="label"></span>`;
           const clusterId = Number(props.cluster_id);
           el.addEventListener('click', async () => {
             const src = map.getSource('places') as GeoJSONSource;
@@ -151,8 +151,8 @@ export const AtlasMap = forwardRef<AtlasHandle, Props>(function AtlasMap(
           : '';
         el.dataset.selected = String(hasSelected);
         el.setAttribute(
-          'aria-label',
-          `${count} places close together${hasSelected ? `, including the selected place ${name}` : ''}. Zoom in to separate them.`,
+          'aria-description',
+          `Zoom in to separate these ${count} places${hasSelected ? `, including the selected place ${name}` : ''}.`,
         );
         const label = el.querySelector('.label');
         if (label) label.textContent = name;
